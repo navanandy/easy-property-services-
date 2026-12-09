@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#2B2D2F"/>
-  <rect y="29" width="32" height="3" fill="#E8620A"/>
-  <text x="16" y="23" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="20" font-weight="700" fill="#E8620A">E</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-29.5 -15 240 240" width="240" height="240" role="img" aria-label="Easy Property Services"><rect x="-29.5" y="-15" width="240" height="240" rx="44" fill="#1F2A33"/><path fill="#E8620A" d="M90.5 4L170 72V98L90.5 34L11 98V72Z"/><path fill="#FFFFFF" d="M90.5 46L158.5 103V132L118 100H70L50 117V206H16V103ZM74 134H132V160H74Z M74 182H140V206H74Z"/></svg>

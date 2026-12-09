@@ -11,9 +11,9 @@ html{scroll-behavior:smooth;scroll-padding-top:80px;}
 body{font-family:'Barlow',sans-serif;color:var(--text);background:#fff;line-height:1.6;}
 a{color:var(--on-light);}
 img{max-width:100%;height:auto;}
-nav{position:sticky;top:0;left:0;right:0;z-index:100;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:var(--slate);}
-.nav-logo{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;letter-spacing:1px;color:#fff;text-decoration:none;}
-.nav-logo span{color:var(--orange);}
+nav{position:sticky;top:0;left:0;right:0;z-index:100;min-height:64px;display:flex;align-items:center;justify-content:space-between;padding:9px 24px;background:var(--slate);}
+.nav-logo{display:flex;align-items:center;line-height:0;text-decoration:none;}
+.nav-logo img,header a img{height:46px;width:auto;display:block;}
 .nav-links{display:flex;gap:22px;align-items:center;}
 .nav-links a{font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.88);text-decoration:none;}
 .nav-links a:hover{color:var(--on-dark);}
