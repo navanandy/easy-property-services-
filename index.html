@@ -6,26 +6,27 @@
 <title>Garden Homes & Granny Flats in Meath | Property Maintenance | EASY Property Services</title>
 <meta name="description" content="Garden homes and granny flats, plus maintenance, extensions and renovations across Meath, Cavan and Louth. Free quotes from EASY Property Services in Navan.">
 <link rel="canonical" href="https://easyproperty.ie/">
-<meta name="theme-color" content="#2B2D2F">
+<meta name="theme-color" content="#1F2A33">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EASY Property Services">
 <meta property="og:title" content="Garden Homes & Granny Flats in Meath | Property Maintenance | EASY Property Services">
 <meta property="og:description" content="Garden homes and granny flats, plus maintenance, extensions and renovations across Meath, Cavan and Louth. Free quotes from EASY Property Services in Navan.">
 <meta property="og:url" content="https://easyproperty.ie/">
-<meta property="og:image" content="https://easyproperty.ie/images/garden-unit.webp">
+<meta property="og:image" content="https://easyproperty.ie/images/hero.jpg">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="667">
-<meta property="og:image:alt" content="Garden home built by EASY Property Services">
+<meta property="og:image:alt" content="Garden home with a pale metal roof in a garden at dusk">
 <meta property="og:locale" content="en_IE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Garden Homes & Granny Flats in Meath | Property Maintenance | EASY Property Services">
 <meta name="twitter:description" content="Garden homes and granny flats, plus maintenance, extensions and renovations across Meath, Cavan and Louth. Free quotes from EASY Property Services in Navan.">
-<meta name="twitter:image" content="https://easyproperty.ie/images/garden-unit.webp">
+<meta name="twitter:image" content="https://easyproperty.ie/images/hero.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/barlow-condensed-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/hero.webp" as="image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,7 +34,7 @@
   "name": "EASY Property Services",
   "url": "https://easyproperty.ie/",
   "email": "info@easyproperty.ie",
-  "image": "https://easyproperty.ie/images/garden-unit.webp",
+  "image": "https://easyproperty.ie/images/hero.jpg",
   "description": "Garden homes and granny flats in block, timber frame or steel frame, plus property maintenance, extensions and renovations. Based in Navan, Co. Meath, and working across Meath, Cavan and Louth.",
   "address": {
     "@type": "PostalAddress",
@@ -106,681 +107,384 @@
 }
 </script>
 <style>
-@font-face{font-family:'Barlow';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/barlow-300.woff2') format('woff2');}
 @font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/barlow-400.woff2') format('woff2');}
-@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/barlow-500.woff2') format('woff2');}
 @font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/barlow-600.woff2') format('woff2');}
-@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/barlow-condensed-400.woff2') format('woff2');}
-@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/barlow-condensed-600.woff2') format('woff2');}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/barlow-condensed-700.woff2') format('woff2');}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/barlow-condensed-800.woff2') format('woff2');}
 @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/barlow-condensed-900.woff2') format('woff2');}
-
-:root{--orange:#E8620A;--on-dark:#FF7A2A;--on-light:#B84300;--orange-lt:#FF7528;--anth:#2B2D2F;--cream:#F5F3EF;--white:#fff;--grey:#6B6E72;--grey-lt:#E8E8E6;--text:#1A1B1C;--text-m:#555759;}
+:root{--slate:#1F2A33;--orange:#E8620A;--orange-dk:#B84300;--stone:#F5F3EF;--ink:#1A1B1C;--mute:#5B6168;--line:#E3DFD8;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{font-family:'Barlow',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
-a{text-decoration:none;color:inherit;}
-
-/* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(27,28,28,0.97);backdrop-filter:blur(12px);border-bottom:2px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;}
-.nav-logo{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;letter-spacing:1px;color:#fff;}
-.nav-logo span{color:var(--orange);}
-.nav-links{display:flex;gap:28px;align-items:center;}
-.nav-links a{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.75);transition:color 0.2s;}
-.nav-links a:hover{color:var(--on-dark);}
-.nav-cta{background:var(--orange)!important;color:#fff!important;padding:8px 14px;border-radius:3px;font-size:19px;font-weight:800;}
-.nav-links a.nav-cta{font-size:19px;font-weight:800;}
-.nav-cta:hover{background:var(--orange-lt)!important;}
-.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:transparent;border:0;color:#fff;}
-.hamburger span{width:24px;height:2px;background:#fff;display:block;transition:all 0.3s;}
-.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:var(--anth);border-top:1px solid rgba(255,255,255,0.1);padding:20px 24px;z-index:99;flex-direction:column;gap:0;}
-.mobile-menu.open{display:flex;}
-.mobile-menu a{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.8);padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.08);}
-
-/* HERO */
-.hero{min-height:100vh;background:var(--anth);display:flex;align-items:center;padding:100px 40px 60px;position:relative;overflow:hidden;}
-.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(232,98,10,0.08) 0%,transparent 60%);}
-.hero::after{content:'';position:absolute;right:-100px;top:-100px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(232,98,10,0.1) 0%,transparent 70%);}
-.hero-inner{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 420px;gap:80px;align-items:center;position:relative;z-index:1;}
-.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(232,98,10,0.15);border:1px solid rgba(232,98,10,0.3);border-radius:20px;padding:5px 14px;margin-bottom:24px;}
-.hero-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--orange);}
-.hero-tag span{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--orange);}
-h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(46px,6vw,76px);font-weight:900;line-height:0.95;letter-spacing:-1px;color:#fff;margin-bottom:24px;}
-h1 em{color:var(--orange);font-style:normal;}
-.hero-sub{font-size:17px;line-height:1.65;color:rgba(255,255,255,0.88);margin-bottom:36px;max-width:480px;}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
-.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:14px 28px;border-radius:3px;transition:all 0.2s;border:none;cursor:pointer;}
-.btn-primary:hover{background:var(--orange-lt);transform:translateY(-1px);}
-.btn-outline{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:13px 28px;border-radius:3px;border:1px solid rgba(255,255,255,0.3);transition:all 0.2s;cursor:pointer;}
-.btn-outline:hover{border-color:var(--on-dark);color:var(--on-dark);}
-.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.hstat{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:20px;}
-.hstat.acc{background:rgba(232,98,10,0.15);border-color:rgba(232,98,10,0.3);}
-.hstat-num{font-family:'Barlow Condensed',sans-serif;font-size:42px;font-weight:900;color:var(--orange);line-height:1;}
-.hstat-label{font-size:12px;color:rgba(255,255,255,0.88);margin-top:4px;line-height:1.4;}
-.hero-areas{margin-top:32px;display:flex;gap:8px;flex-wrap:wrap;}
-.area-pill{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:5px 14px;font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:600;color:rgba(255,255,255,0.9);}
-.area-pill.on{background:transparent;border-color:var(--on-dark);color:var(--on-dark);}
-
-/* SECTIONS */
-section{padding:90px 40px;}
-.container{max-width:1100px;margin:0 auto;}
-.sec-tag{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--on-light);margin-bottom:12px;}
-h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,5vw,56px);font-weight:900;line-height:1.0;letter-spacing:-0.5px;color:var(--text);margin-bottom:16px;}
-h2 em{color:var(--orange);font-style:normal;}
-h2.light{color:#fff;}
-.sec-sub{font-size:16px;line-height:1.65;color:var(--text-m);max-width:560px;margin-bottom:50px;}
-.sec-sub.light{color:rgba(255,255,255,0.88);}
-
-/* SERVICES */
-.bg-cream{background:var(--cream);}
-.bg-dark{background:var(--anth);}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-.svc-card{background:#fff;border:1px solid var(--grey-lt);border-radius:6px;padding:32px;position:relative;overflow:hidden;transition:all 0.25s;display:flex;flex-direction:column;}
-.svc-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--orange);transform:scaleY(0);transform-origin:bottom;transition:transform 0.3s;}
-.svc-card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,0.1);border-color:rgba(232,98,10,0.3);}
-.svc-card:hover::before{transform:scaleY(1);}
-.svc-icon{font-size:32px;display:block;margin-bottom:16px;}
-.svc-num{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--on-light);margin-bottom:8px;}
-.svc-card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;color:var(--text);margin-bottom:12px;}
-.svc-card p{font-size:14px;line-height:1.65;color:var(--text-m);margin-bottom:18px;flex:1;}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px;}
-.tag{background:var(--cream);border:1px solid var(--grey-lt);border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--grey);font-family:'Barlow Condensed',sans-serif;}
-.svc-link{display:inline-flex;align-items:center;gap:6px;font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:var(--on-light);border-top:1px solid var(--grey-lt);padding-top:16px;margin-top:auto;transition:gap 0.2s;cursor:pointer;}
-.svc-link:hover{gap:10px;}
-
-/* GARDEN UNITS */
-.garden-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:60px;}
-.garden-badge{display:inline-block;background:#2B2D2F;border:1px solid var(--on-dark);border-radius:3px;padding:4px 12px;font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--on-dark);margin-bottom:16px;}
-.garden-points{display:flex;flex-direction:column;gap:16px;margin-top:28px;}
-.gp{display:flex;gap:14px;align-items:flex-start;}
-.gp-icon{width:36px;height:36px;background:rgba(232,98,10,0.15);border:1px solid rgba(232,98,10,0.3);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;margin-top:2px;}
-.gp strong{display:block;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;color:#fff;margin-bottom:2px;}
-.gp span{font-size:14px;color:rgba(255,255,255,0.9);line-height:1.5;}
-.garden-visual{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;position:relative;overflow:hidden;}
-.garden-visual::after{content:'45m²';position:absolute;bottom:20px;right:20px;font-family:'Barlow Condensed',sans-serif;font-size:48px;font-weight:900;color:rgba(232,98,10,0.15);line-height:1;}
-.garden-visual .big-icon{font-size:72px;}
-.garden-visual p{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.25);}
-
-/* GARDEN PACKAGES */
-.packages-title{text-align:center;margin-bottom:40px;}
-.packages-title h3{font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:800;color:#fff;margin-bottom:8px;}
-.packages-title p{color:rgba(255,255,255,0.88);font-size:15px;}
-.packages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:18px;}
-.pkg-card{border-radius:8px;padding:32px;position:relative;transition:transform 0.25s;}
-.pkg-card:hover{transform:translateY(-4px);}
-.pkg-standard{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);}
-.pkg-featured{background:rgba(232,98,10,0.12);border:2px solid var(--orange);}
-.pkg-premium{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);}
-.pkg-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--orange);color:#1A1B1C;font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 14px;border-radius:20px;white-space:nowrap;}
-.pkg-icon{font-size:36px;margin-bottom:16px;display:block;}
-.pkg-card h4{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;color:#fff;margin-bottom:6px;}
-.pkg-card .pkg-sub{font-size:14px;color:rgba(255,255,255,0.9);margin-bottom:20px;}
-.pkg-price{font-family:'Barlow Condensed',sans-serif;margin-bottom:20px;}
-.pkg-from{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.88);display:block;}
-.pkg-num{font-size:44px;font-weight:900;color:var(--orange);line-height:1.1;}
-.pkg-note{font-size:13px;color:rgba(255,255,255,0.88);margin-top:2px;display:block;}
-.pkg-list{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px;}
-.pkg-list li{font-size:14px;color:rgba(255,255,255,0.92);display:flex;align-items:center;gap:8px;line-height:1.4;}
-.pkg-list li::before{content:'✓';color:var(--orange);font-weight:700;font-size:12px;flex-shrink:0;}
-.pkg-btn{display:block;text-align:center;background:var(--orange);color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:12px 20px;border-radius:3px;transition:background 0.2s;cursor:pointer;}
-.pkg-btn:hover{background:var(--orange-lt);}
-.pkg-btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.75);color:#fff;}
-.pkg-btn.outline:hover{border-color:var(--on-dark);color:var(--on-dark);}
-.garden-note{margin-top:40px;text-align:center;padding:20px;background:rgba(232,98,10,0.08);border:1px solid rgba(232,98,10,0.2);border-radius:6px;}
-.garden-note p{font-size:15px;color:rgba(255,255,255,0.9);line-height:1.6;}
-.garden-note strong{color:var(--on-dark);}
-
-/* AREAS */
-.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px;}
-.area-card{background:#fff;border:1px solid var(--grey-lt);border-radius:6px;padding:24px 20px;text-align:center;}
-.area-dot{width:8px;height:8px;border-radius:50%;background:var(--orange);margin:0 auto 12px;}
-.area-card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;color:var(--text);margin-bottom:8px;}
-.area-card p{font-size:12px;color:var(--grey);line-height:1.6;}
-.areas-cta{text-align:center;}
-.areas-cta p{font-size:14px;color:var(--text-m);margin-bottom:16px;}
-
-/* WHY */
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-.why-card{padding:28px;border:1px solid var(--grey-lt);border-radius:6px;transition:all 0.2s;}
-.why-card:hover{border-color:rgba(232,98,10,0.3);transform:translateY(-2px);}
-.why-num{font-family:'Barlow Condensed',sans-serif;font-size:48px;font-weight:900;color:var(--orange);line-height:1;opacity:0.2;margin-bottom:12px;}
-.why-card h3{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:var(--text);margin-bottom:8px;}
-.why-card p{font-size:14px;line-height:1.65;color:var(--text-m);}
-
-/* CONTACT */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
-.contact-info{display:flex;flex-direction:column;gap:20px;margin-top:28px;}
-.ci{display:flex;gap:16px;align-items:flex-start;}
-.ci-icon{width:42px;height:42px;background:rgba(232,98,10,0.15);border:1px solid rgba(232,98,10,0.3);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
-.ci strong{display:block;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:var(--on-dark);margin-bottom:2px;}
-.ci span{font-size:15px;color:rgba(255,255,255,0.92);}
-.form-box{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:32px;}
-.form-box h3{font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:800;color:#fff;margin-bottom:8px;}
-.form-box .form-note{font-size:15px;color:rgba(255,255,255,0.88);margin-bottom:24px;}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.fg{margin-bottom:14px;}
-.fg label{display:block;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.94);margin-bottom:6px;}
-.fg input,.fg select,.fg textarea{width:100%;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:4px;padding:11px 14px;color:#fff;font-family:'Barlow',sans-serif;font-size:14px;outline:none;transition:border-color 0.2s;}
-.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--orange);}
-.fg select option{background:#2B2D2F;}
-.fg textarea{min-height:100px;resize:vertical;}
-.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,0.7);}
-.fs-success{display:none;background:rgba(39,174,96,0.15);border:1px solid rgba(39,174,96,0.3);border-radius:4px;padding:16px;color:#52be80;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;text-align:center;margin-bottom:14px;}
-.fs-error{display:none;background:rgba(231,76,60,0.15);border:1px solid rgba(231,76,60,0.3);border-radius:4px;padding:12px;color:#f1948a;font-size:13px;margin-bottom:14px;}
-
-/* FOOTER */
-footer{background:#141516;border-top:2px solid var(--orange);padding:36px 40px;}
-.footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
-.footer-logo{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:#fff;}
-.footer-logo span{color:var(--orange);}
-.footer-links{display:flex;gap:24px;flex-wrap:wrap;}
-.footer-links a{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.5px;text-transform:uppercase;color:rgba(255,255,255,0.86);transition:color 0.2s;}
-.footer-links a:hover{color:var(--on-dark);}
-.footer-social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:16px;}
-.social-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:4px;font-family:Barlow Condensed,sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:opacity 0.2s;}
-.social-btn:hover{opacity:0.85;}
-.insta-btn{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;}
-.fb-btn{background:#1877f2;color:#fff;}
-.footer-copy{font-size:13px;color:rgba(255,255,255,0.78);}
-
-/* REVEAL */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease;}
-.reveal.visible{opacity:1;transform:translateY(0);}
-
-/* RESPONSIVE */
-@media(max-width:960px){
-  nav{padding:0 20px;}
-  .nav-links{display:none;}
-  .hamburger{display:flex;}
-  .hero{padding:90px 24px 60px;}
-  .hero-inner{grid-template-columns:1fr;gap:40px;}
-  .hero-stats{grid-template-columns:repeat(4,1fr);}
-  section{padding:60px 24px;}
-  .services-grid,.packages-grid{grid-template-columns:1fr;}
-  .garden-intro,.contact-grid{grid-template-columns:1fr;gap:40px;}
-  .areas-grid{grid-template-columns:1fr 1fr;}
-  .why-grid{grid-template-columns:1fr 1fr;}
-  .form-row{grid-template-columns:1fr;}
-  .footer-inner{flex-direction:column;text-align:center;}
-  .footer-links{justify-content:center;}
-}
-@media(max-width:600px){
-  h1{font-size:42px;}
-  .hero-stats{grid-template-columns:1fr 1fr;}
-  .areas-grid{grid-template-columns:1fr 1fr;}
-  .why-grid{grid-template-columns:1fr;}
-}
-
-h1 .h1-lead{display:block;font-size:clamp(16px,1.9vw,22px);font-weight:800;letter-spacing:0.3px;line-height:1.3;text-transform:uppercase;color:var(--on-dark);margin-bottom:16px;}
-.bg-dark .sec-tag{color:var(--on-dark);}
+html{scroll-behavior:smooth;scroll-padding-top:72px;}
+body{font-family:'Barlow',sans-serif;color:var(--ink);background:#fff;font-size:15px;line-height:1.5;}
+img{max-width:100%;height:auto;}
+a{color:var(--orange-dk);}
 .skip{position:absolute;left:8px;top:-40px;background:#fff;color:#1A1B1C;padding:8px 12px;z-index:300;font-weight:700;}
 .skip:focus{top:8px;}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--on-dark);outline-offset:3px;}
-.garden-photo{position:relative;border-radius:8px;overflow:hidden;background:#1B1C1C;}
-.garden-photo img{width:100%;height:auto;display:block;aspect-ratio:1000/667;object-fit:cover;}
-.garden-photo-badges{position:absolute;left:16px;right:16px;bottom:16px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;}
-.photo-chip{background:rgba(27,28,28,0.92);border:1px solid rgba(255,122,42,0.8);border-radius:5px;padding:10px 14px;color:#fff;}
-.photo-chip-num{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:900;color:var(--on-dark);line-height:1;}
-.photo-chip-label{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;margin-top:2px;}
-.photo-chip.price{background:#E8620A;border:0;color:#1A1B1C;}
-.photo-chip.price .photo-chip-label{color:#1A1B1C;}
-.photo-chip-label.strong{font-size:14px;letter-spacing:0.4px;}
-.planning-note{margin:0 0 48px;padding:18px 20px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.16);border-radius:6px;}
-.planning-note p{font-size:15px;line-height:1.65;color:rgba(255,255,255,0.92);}
-.planning-note a{color:var(--on-dark);text-decoration:underline;}
-.pkg-card{padding:0;overflow:visible;}
-.pkg-media{position:relative;overflow:hidden;border-radius:8px 8px 0 0;}
-.pkg-media img{width:100%;height:220px;object-fit:cover;display:block;}
-.pkg-body{padding:24px 28px 28px;}
-.img-badge{position:absolute;top:12px;left:12px;background:#1B1C1C;color:#fff;border-radius:3px;padding:4px 10px;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;}
-.img-badge.accent{background:#E8620A;color:#1A1B1C;}
-.instagram{padding:60px 40px;background:#111314;}
-.instagram .sec-tag{color:var(--on-dark);}
-.fb-btn{background:#166FE0;}
-.insta-lead{color:rgba(255,255,255,0.88);font-size:16px;margin:0 auto 28px;max-width:560px;line-height:1.6;}
-.insta-follow{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;padding:14px 28px;border-radius:6px;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;letter-spacing:1px;text-transform:uppercase;}
-#submit-btn,.btn-callback{width:100%;justify-content:center;}
-.btn-callback{display:flex;align-items:center;margin-top:10px;background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.8);font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:13px 28px;border-radius:3px;cursor:pointer;}
-.btn-callback:hover{border-color:var(--on-dark);color:var(--on-dark);}
-.callback-inline{margin-top:12px;}
-.privacy-note{font-size:14px;line-height:1.55;color:rgba(255,255,255,0.88);margin-top:14px;}
-.privacy-note a{color:var(--on-dark);text-decoration:underline;}
+nav{position:sticky;top:0;z-index:20;background:var(--slate);display:flex;align-items:center;justify-content:space-between;padding:10px 16px;height:64px;}
+.nav-logo{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;letter-spacing:1px;color:#fff;text-decoration:none;line-height:1;}
+.nav-logo span{color:var(--orange);}
+.nav-links{display:none;gap:22px;align-items:center;}
+.nav-links a{font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.9);text-decoration:none;}
+.nav-links a.nav-cta{background:var(--orange);color:#fff;padding:8px 14px;border-radius:8px;font-size:19px;font-weight:800;}
+.hamburger{display:flex;flex-direction:column;gap:5px;background:transparent;border:0;padding:8px;cursor:pointer;}
+.hamburger span{width:24px;height:2px;background:#fff;display:block;}
+.mobile-menu{display:none;background:var(--slate);padding:4px 18px 12px;}
+.mobile-menu.open{display:flex;flex-direction:column;}
+.mobile-menu a{color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);}
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,rgba(31,42,51,.55),rgba(31,42,51,.9)),url('images/hero.webp') center/cover no-repeat;padding:28px 18px 26px;}
+.hero-inner{max-width:1100px;margin:0 auto;}
+.chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(232,98,10,.18);border:1px solid var(--orange);color:#FFD7C2;border-radius:20px;padding:4px 10px;}
+.hero h1{font-family:'Barlow Condensed',sans-serif;font-size:38px;line-height:1.02;font-weight:800;margin:14px 0 10px;color:#fff;max-width:16ch;}
+.hero h1 em{font-style:normal;color:#FF8A3D;}
+.hero .lede{color:#E4E7EA;font-size:15px;max-width:36rem;}
+.btns{display:grid;gap:10px;margin-top:18px;}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:19px;letter-spacing:.04em;padding:13px 16px;border-radius:8px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;width:100%;}
+.btn.p{background:var(--orange);color:#fff;}
+.btn.s{background:#fff;color:var(--slate);border:2px solid transparent;}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:18px;font-size:13px;color:#E4E7EA;}
+.trust div:before{content:'✓ ';color:#FF8A3D;font-weight:700;}
+section{padding:26px 18px;}
+.wrap{max-width:1100px;margin:0 auto;}
+.eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-dk);}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:32px;line-height:1.05;font-weight:800;margin:4px 0 14px;color:var(--slate);}
+.cards{display:grid;gap:10px;}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;gap:12px;align-items:flex-start;background:#fff;}
+.ic{flex:none;width:40px;height:40px;border-radius:10px;background:var(--stone);display:grid;place-items:center;color:var(--orange);font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;}
+.card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:700;color:var(--slate);line-height:1.1;margin-bottom:4px;}
+.card p{font-size:14px;color:var(--mute);}
+.card a{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--orange-dk);text-decoration:none;}
+.stone{background:var(--stone);}
+.ph{border:2px dashed #C9C2B6;border-radius:12px;padding:18px;text-align:center;color:#5B6168;font-size:14px;background:#fff;line-height:1.5;}
+.gh{background:var(--slate);color:#fff;}
+.gh .eyebrow{color:#FF8A3D;}
+.gh h2,.gh .h2{color:#fff;}
+.gh .intro{color:#D5DADE;font-size:15px;max-width:40rem;}
+.pk{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0;}
+.pk div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:10px 6px;text-align:center;}
+.pk b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;color:#FF8A3D;line-height:1;}
+.pk span{font-size:12px;color:#D5DADE;}
+.gh .btn{max-width:420px;}
+.note{font-size:13px;color:#D5DADE;margin-top:10px;}
+.note a{color:#FFD7C2;}
+.pkgs{display:grid;gap:10px;margin-top:16px;}
+.pkg{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px;}
+.pkg h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;color:#fff;margin-bottom:6px;}
+.pkg ul{margin:0 0 10px 1.1em;color:#D5DADE;font-size:14px;}
+.pkg a{color:#FFD7C2;font-weight:700;text-decoration:none;}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.gal figure{margin:0;}
+.gal img{width:100%;height:140px;object-fit:cover;border-radius:10px;display:block;}
+.gal figcaption{font-size:12px;color:var(--mute);margin-top:6px;}
+.steps{display:grid;gap:0;}
+.steps div{padding:10px 0 10px 46px;position:relative;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute);}
+.steps b{display:block;color:var(--slate);font-size:16px;}
+.steps span.n{position:absolute;left:0;top:10px;width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;}
+.towns{display:flex;flex-wrap:wrap;gap:6px;}
+.towns a,.towns span{border:1px solid var(--line);border-radius:16px;padding:5px 10px;font-size:13px;color:var(--slate);text-decoration:none;background:#fff;}
+.towns a{color:var(--orange-dk);border-color:#E7C3AE;font-weight:700;}
+.why{display:grid;gap:10px;}
+.why article{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff;}
+.why h3{font-family:'Barlow Condensed',sans-serif;font-size:20px;color:var(--slate);margin-bottom:4px;}
+.why p{font-size:14px;color:var(--mute);}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0;}
+.faq summary{font-weight:700;color:var(--slate);cursor:pointer;font-size:16px;}
+.faq p{margin-top:8px;color:var(--ink);font-size:15px;font-weight:400;}
+.form-wrap{background:var(--stone);}
+.form-box h2{margin-bottom:6px;}
+.form-note,.privacy-note{color:var(--mute);font-size:14px;margin-bottom:12px;}
+.privacy-note{margin-top:12px;}
+.privacy-note a{color:var(--orange-dk);}
+.form-row{display:grid;gap:0;}
+.fg{margin-bottom:8px;}
+.fg label{display:block;font-size:13px;font-weight:700;color:var(--slate);margin-bottom:4px;}
+.fg input,.fg select,.fg textarea{width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 12px;color:var(--ink);font-family:'Barlow',sans-serif;font-size:16px;}
+.fg textarea{min-height:88px;}
+.fs-success,.fs-error{display:none;padding:12px;border-radius:8px;margin-bottom:10px;}
+.fs-success{background:#E5F6EC;color:#1E6B3A;}
+.fs-error{background:#FDECEA;color:#8E2B22;}
 .hp{position:absolute;left:-9999px;height:0;overflow:hidden;}
-.ci a{text-decoration:underline;}
-html{scroll-padding-top:80px;}
-section[id]{scroll-margin-top:80px;}
-@media (prefers-reduced-motion: reduce){
-  .reveal{opacity:1;transform:none;transition:none;}
-  html{scroll-behavior:auto;}
+.btn-callback{margin-top:8px;background:#fff;color:var(--slate);border:2px solid var(--slate);}
+footer{background:var(--slate);color:#AEB6BD;font-size:13px;padding:22px 18px 96px;}
+.footer-links{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0;}
+.footer-links a,.footer-social a{color:#E4E7EA;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.04em;text-transform:uppercase;}
+.footer-logo{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:#fff;letter-spacing:.04em;}
+.footer-logo span{color:var(--orange);}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08);z-index:30;}
+.mobile-bar .btn{font-size:16px;padding:11px;font-weight:800;}
+.mobile-bar .btn.p{color:#1A1B1C;}
+.mobile-bar .btn.s{border:2px solid var(--slate);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
+@media(min-width:860px){
+  .nav-links{display:flex;}
+  .hamburger,.mobile-menu{display:none !important;}
+  nav{padding:10px 32px;}
+  .hero{padding:64px 40px 56px;}
+  .hero h1{font-size:64px;max-width:14ch;}
+  .hero .lede{font-size:18px;}
+  .btns{grid-template-columns:280px 280px;max-width:580px;}
+  .trust{grid-template-columns:repeat(4,max-content);gap:8px 22px;}
+  section{padding:48px 40px;}
+  .cards{grid-template-columns:1fr 1fr 1fr;}
+  .pkgs{grid-template-columns:1fr 1fr 1fr;}
+  .gal{grid-template-columns:repeat(4,1fr);}
+  .gal img{height:180px;}
+  .steps{grid-template-columns:1fr 1fr 1fr;gap:16px;}
+  .steps div{border:1px solid var(--line);border-radius:12px;padding:16px 16px 16px 58px;}
+  .why{grid-template-columns:1fr 1fr 1fr;}
+  .form-row{grid-template-columns:1fr 1fr;gap:8px;}
+  .form-box{max-width:720px;}
+  .pk{max-width:520px;}
+  .mobile-bar{display:none;}
+  footer{padding-bottom:28px;}
 }
-
-
-.trust-strip{background:#fff;border-bottom:1px solid var(--grey-lt);padding:22px 24px;}
-.trust-strip ul{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;list-style:none;}
-.trust-strip li{font-size:15px;line-height:1.45;color:var(--text);}
-.trust-strip strong{display:block;font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;color:var(--on-light);margin-bottom:4px;}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.gallery-grid figure{margin:0;}
-.gallery-grid img{width:100%;height:240px;object-fit:cover;display:block;border-radius:6px;}
-.gallery-grid figcaption{font-size:14px;color:var(--text-m);margin-top:8px;line-height:1.45;}
-.faq-list{display:flex;flex-direction:column;gap:12px;max-width:800px;}
-.faq-list details{background:#fff;border:1px solid var(--grey-lt);border-radius:6px;padding:14px 18px;}
-.faq-list summary{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;cursor:pointer;color:var(--text);}
-.faq-list p{margin-top:8px;color:var(--text);font-size:16px;line-height:1.6;}
-.faq-list a{color:var(--on-light);text-decoration:underline;}
-.area-card a{color:var(--on-light);text-decoration:underline;font-weight:700;}
-.mobile-bar{display:none;}
-@media(max-width:960px){
-  .trust-strip ul{grid-template-columns:1fr;}
-  .gallery-grid{grid-template-columns:1fr;}
-}
-@media(max-width:600px){
-  .hero{min-height:0;padding-top:76px;padding-bottom:16px;}
-  .hero-sub{margin-bottom:18px;}
-  .hero-areas{margin-top:14px;}
-  .hstat{padding:12px 14px;}
-  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:120;background:#1B1C1C;border-top:2px solid var(--orange);padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;}
-  .mobile-bar a{flex:1;justify-content:center;text-align:center;padding:12px 6px;font-size:15px;font-weight:800;}
-  .mobile-bar .btn-primary{color:#1A1B1C;}
-  .mobile-bar .btn-outline{color:#fff;border-color:rgba(255,255,255,0.8);}
-  body{padding-bottom:76px;}
-}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}}
 </style>
-<noscript><style>.reveal{opacity:1;transform:none;transition:none;}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <nav aria-label="Primary">
   <a class="nav-logo" href="#home"><span>E</span>ASY Property Services</a>
   <div class="nav-links">
     <a href="#services">Services</a>
-    <a href="garden-homes.html">Garden Homes</a>
+    <a href="garden-homes.html">Garden homes</a>
     <a href="#areas">Areas</a>
-    <a href="#why-us">Why Us</a>
-    <a href="#contact" class="nav-cta" onclick="setEnquiry('quote')">Free Quote</a>
+    <a href="#contact" class="nav-cta" onclick="setEnquiry('quote')">Free quote</a>
   </div>
-  <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-    <span></span><span></span><span></span>
-  </button>
+  <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
   <a href="#services" onclick="closeMenu()">Services</a>
-  <a href="garden-homes.html" onclick="closeMenu()">Garden Homes</a>
-  <a href="#areas" onclick="closeMenu()">Areas We Cover</a>
-  <a href="#why-us" onclick="closeMenu()">Why EASY</a>
-  <a href="#contact" onclick="closeMenu();setEnquiry('quote')">Get a Free Quote</a>
-  <a href="#callback-btn" onclick="closeMenu();setEnquiry('callback')">Request a Callback</a>
+  <a href="garden-homes.html" onclick="closeMenu()">Garden homes</a>
+  <a href="#areas" onclick="closeMenu()">Areas</a>
+  <a href="property-maintenance-navan.html" onclick="closeMenu()">Navan</a>
+  <a href="property-maintenance-trim.html" onclick="closeMenu()">Trim</a>
+  <a href="property-maintenance-kells.html" onclick="closeMenu()">Kells</a>
+  <a href="property-maintenance-ashbourne.html" onclick="closeMenu()">Ashbourne</a>
+  <a href="property-maintenance-drogheda.html" onclick="closeMenu()">Drogheda</a>
+  <a href="#contact" onclick="closeMenu();setEnquiry('quote')">Get a free quote</a>
+  <a href="#callback-btn" onclick="closeMenu();setEnquiry('callback')">Request a callback</a>
 </div>
-
 <main id="main">
 <section class="hero" id="home">
   <div class="hero-inner">
-    <div>
-      <h1>
-        <span class="h1-lead">Garden homes and granny flats in Meath, Cavan and Louth</span>
-        Built Right.<br><em>Every</em><br>Time.
-      </h1>
-      <p class="hero-sub">Property maintenance, extensions, renovations, garden homes and granny flats. 20+ years in construction — one enquiry sorts it.</p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn-primary" onclick="setEnquiry('quote')">Get a Free Quote →</a>
-        <a href="#callback-btn" class="btn-outline" onclick="setEnquiry('callback')">Request a Callback</a>
-      </div>
-      <div class="hero-areas">
-        <span class="area-pill on">Co. Meath</span>
-        <span class="area-pill">Co. Cavan</span>
-        <span class="area-pill">Co. Louth</span>
-      </div>
+    <span class="chip">Navan · Meath · Cavan · Louth</span>
+    <h1>Repairs, extensions &amp; <em>garden homes</em>, sorted by one local team.</h1>
+    <p class="lede">Roofs, gutters, painting, attic conversions and turnkey garden homes in block, timber frame or steel frame. Free site visit and a clear written price.</p>
+    <div class="btns">
+      <a class="btn p" href="#contact" onclick="setEnquiry('quote')">Get a free quote</a>
+      <a class="btn s" href="#callback-btn" onclick="setEnquiry('callback')">Request a callback</a>
     </div>
-    <div class="hero-stats">
-      <div class="hstat acc">
-        <div class="hstat-num">20+</div>
-        <div class="hstat-label">Years in Construction &amp; Property</div>
-      </div>
-      <div class="hstat">
-        <div class="hstat-num">3</div>
-        <div class="hstat-label">Counties Covered</div>
-      </div>
-      <div class="hstat">
-        <div class="hstat-num">45m²</div>
-        <div class="hstat-label">Garden homes where Class 3A may apply</div>
-      </div>
-      <div class="hstat">
-        <div class="hstat-num">1</div>
-        <div class="hstat-label">Enquiry covers every trade</div>
-      </div>
+    <div class="trust">
+      <div>Free site visit</div>
+      <div>Written quote</div>
+      <div>Meath, Cavan &amp; Louth</div>
+      <div>20+ years in trade</div>
     </div>
   </div>
 </section>
 
-<section class="trust-strip" aria-label="At a glance">
-  <ul>
-    <li><strong>Areas covered</strong> Co. Meath, Co. Cavan and Co. Louth.</li>
-    <li><strong>Free quotes</strong> Site visits and written prices, with no obligation.</li>
-  </ul>
-</section>
-
-<section class="bg-cream" id="services">
-  <div class="container">
-    <div class="reveal">
-      <div class="sec-tag">What We Do</div>
-      <h2>Every Job. <em>Every Size.</em></h2>
-      <p class="sec-sub">Whether it's a leaking gutter or a full extension — we have the team, the experience and the equipment to get it done right.</p>
-    </div>
-    <div class="services-grid">
-      <article class="svc-card reveal">
-        <span class="svc-icon" aria-hidden="true">🔧</span>
-        <div class="svc-num">Service 01</div>
-        <h3>Property Maintenance</h3>
-        <p>The small jobs that make a big difference. Fixed fast, priced fairly. Roofing, gutters, painting, fencing, doors and windows — no job too small.</p>
-        <div class="tags">
-          <span class="tag">Roofing</span>
-          <span class="tag">Gutters</span>
-          <span class="tag">Painting</span>
-          <span class="tag">Plastering</span>
-          <span class="tag">Fencing</span>
-          <span class="tag">Doors &amp; Windows</span>
-          <span class="tag">Power Washing</span>
-          <span class="tag">Driveways</span>
-          <span class="tag">General Repairs</span>
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>One local team. Every trade.</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="ic">01</div>
+        <div>
+          <h3>Property maintenance</h3>
+          <p>Roofing, gutters, painting, plastering, fencing, doors and windows, power washing, driveways.</p>
+          <a href="#contact" onclick="quoteForService('Property Maintenance')">See maintenance →</a>
         </div>
-        <a class="svc-link" href="#contact" onclick="quoteForService('Property Maintenance')">Get a Free Quote →</a>
       </article>
-
-      <article class="svc-card reveal">
-        <span class="svc-icon" aria-hidden="true">🏗️</span>
-        <div class="svc-num">Service 02</div>
-        <h3>Extensions &amp; Renovations</h3>
-        <p>Got planning? We'll take it from there. Extensions, attic conversions, full renovations — project managed from groundworks to final finish.</p>
-        <div class="tags">
-          <span class="tag">Extensions</span>
-          <span class="tag">Attic Conversions</span>
-          <span class="tag">Bathroom Fit-Out</span>
-          <span class="tag">Kitchen Renovations</span>
-          <span class="tag">Blockwork</span>
-          <span class="tag">Insulation</span>
-          <span class="tag">Dry Lining</span>
+      <article class="card">
+        <div class="ic">02</div>
+        <div>
+          <h3>Extensions &amp; renovations</h3>
+          <p>Got planning? Attic conversions, bathrooms, kitchens, blockwork, insulation and dry lining, from groundworks to the finish.</p>
+          <a href="#contact" onclick="quoteForService('Extension / Renovation')">See renovations →</a>
         </div>
-        <a class="svc-link" href="#contact" onclick="quoteForService('Extension / Renovation')">Get a Free Quote →</a>
       </article>
-
-      <article class="svc-card reveal">
-        <span class="svc-icon" aria-hidden="true">🏡</span>
-        <div class="svc-num">Service 03</div>
-        <h3>Garden Homes &amp; Granny Flats</h3>
-        <p>Turnkey garden homes and granny flats. A detached house in the rear garden may be exempt under Class 3A (S.I. No. 340 of 2026) if the conditions are met — confirm that with your local council before you build.</p>
-        <div class="tags">
-          <span class="tag">Class 3A, conditions apply</span>
-          <span class="tag">Block</span>
-          <span class="tag">Timber Frame</span>
-          <span class="tag">Steel Frame</span>
-          <span class="tag">Fully Insulated</span>
-          <span class="tag">Electrics &amp; Plumbing</span>
-          <span class="tag">Turnkey</span>
+      <article class="card">
+        <div class="ic">03</div>
+        <div>
+          <h3>Garden homes (Class 3A)</h3>
+          <p>Turnkey garden homes and granny flats in block, timber frame or steel frame. A rear-garden house may be exempt under Class 3A only if the conditions are met.</p>
+          <a href="garden-homes.html">See garden homes →</a>
         </div>
-        <a class="svc-link" href="#contact" onclick="quoteForService('Garden home / granny flat')">Get a Free Quote →</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="bg-dark" id="garden-units">
-  <div class="container">
-    <div class="garden-intro">
-      <div class="garden-photo reveal">
-        <img src="images/garden-unit.webp" width="1000" height="667" alt="Single-storey garden home with a covered deck, built by EASY Property Services" loading="lazy" decoding="async">
-        <div class="garden-photo-badges">
-          <div class="photo-chip">
-            <div class="photo-chip-num">45m²</div>
-            <div class="photo-chip-label">Class 3A may apply</div>
-          </div>
-          <div class="photo-chip price">
-            <div class="photo-chip-label strong">From €59,000</div>
-            <div class="photo-chip-label">Fully turnkey</div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="garden-badge">Class 3A — conditions apply</div>
-        <h2 class="light">Your Garden.<br><em>Your Extra Income.</em></h2>
-        <p class="sec-sub light">We build garden homes and granny flats turnkey, from foundations to front door. A detached house in the rear garden can be exempted development under Class 3A, but only when the conditions are met. It is not automatic.</p>
-        <div class="garden-points">
-          <div class="gp">
-            <div class="gp-icon" aria-hidden="true">📋</div>
-            <div>
-              <strong>Class 3A, if the site qualifies</strong>
-              <span>S.I. No. 340 of 2026 came into operation on 27 July 2026. It can exempt a detached house in the rear garden, at least 32m² and no more than 45m² together with other Class 3 structures. The house has to be started and finished by 31 December 2030. Building regulations still apply.</span>
-            </div>
-          </div>
-          <div class="gp">
-            <div class="gp-icon" aria-hidden="true">🧱</div>
-            <div>
-              <strong>Block, timber frame or steel frame</strong>
-              <span>Garden homes are built in block, timber frame or steel frame, all to full Irish building regulation standard.</span>
-            </div>
-          </div>
-          <div class="gp">
-            <div class="gp-icon" aria-hidden="true">💰</div>
-            <div>
-              <strong>Extra income, within the rules</strong>
-              <span>Some owners use a finished garden home for family, or look at longer-term use linked to the main house. Short-term letting is not allowed, the unit cannot be sold off separately, and the main house has to be the owner's own home when work starts. Check with your local council before you rely on an exemption or on any income.</span>
-            </div>
-          </div>
-          <div class="gp">
-            <div class="gp-icon" aria-hidden="true">🔑</div>
-            <div>
-              <strong>Fully Turnkey</strong>
-              <span>Foundations, walls, roof, insulation, plastering, electrics, plumbing and painting — all included.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="planning-note reveal">
-      <p>There is more to Class 3A than the floor area. The council needs at least 14 days' notice before work starts, including the location and Eircode. The house is lived in with the main house. Height, boundary distances, private open space, access and services are all conditioned too. Read <a href="https://www.irishstatutebook.ie/eli/2026/si/340/made/en/html">S.I. No. 340 of 2026</a>, the <a href="https://www.gov.ie/en/department-of-housing-local-government-and-heritage/publications/planning-and-development-exempted-development-act-of-2000-no-3-regulations-2026-si-340-of-2026/">Department's note on gov.ie</a>, and our <a href="garden-homes.html">plain-English garden homes guide</a>. Confirm your own site with the local council. We can help prepare that notification. We don't decide whether a site qualifies.</p>
-    </div>
-
-    <div class="packages-title reveal">
-      <h3>Choose Your Package</h3>
-      <p>Garden homes are built in block, timber frame or steel frame. The prices below are the timber-frame and block packages, all fully insulated and to building regulation standard. Ask for a quote for a steel frame.</p>
-    </div>
-    <div class="packages-grid">
-      <article class="pkg-card pkg-standard reveal">
-        <div class="pkg-media">
-          <img src="images/package-timber.webp" width="800" height="524" alt="Timber garden home with vertical cladding and a covered porch" loading="lazy" decoding="async">
-          <span class="img-badge">Timber Frame</span>
-        </div>
-        <div class="pkg-body">
-          <span class="pkg-icon" aria-hidden="true">🪵</span>
-          <h4>Timber Frame</h4>
-          <div class="pkg-sub">Fast build · lightweight · well insulated</div>
-          <div class="pkg-price">
-            <span class="pkg-from">From</span>
-            <span class="pkg-num">€59,000</span>
-            <span class="pkg-note">fully finished · turnkey</span>
-          </div>
-          <ul class="pkg-list">
-            <li>6-inch timber stud frame construction</li>
-            <li>Full external render finish</li>
-            <li>100mm cavity insulation</li>
-            <li>uPVC windows &amp; doors</li>
-            <li>Electrics &amp; LED lighting</li>
-            <li>Plumbing &amp; bathroom fit-out</li>
-            <li>Internal plastering &amp; painting</li>
-            <li>Help with the council notification</li>
-          </ul>
-          <a class="pkg-btn outline" href="#contact" onclick="quoteForService('Garden Unit — Timber Frame')">Get a Quote →</a>
-        </div>
-      </article>
-
-      <article class="pkg-card pkg-featured reveal">
-        <div class="pkg-badge">Most Popular</div>
-        <div class="pkg-media">
-          <img src="images/package-block.webp" width="800" height="420" alt="Dark timber garden home with large windows" loading="lazy" decoding="async">
-          <span class="img-badge accent">Solid Block</span>
-        </div>
-        <div class="pkg-body">
-          <span class="pkg-icon" aria-hidden="true">🧱</span>
-          <h4>Solid Block</h4>
-          <div class="pkg-sub">Most popular · durable · premium finish</div>
-          <div class="pkg-price">
-            <span class="pkg-from">From</span>
-            <span class="pkg-num">€79,000</span>
-            <span class="pkg-note">fully finished · turnkey</span>
-          </div>
-          <ul class="pkg-list">
-            <li>Solid block &amp; cavity wall construction</li>
-            <li>External render or brick finish</li>
-            <li>Full cavity &amp; floor insulation</li>
-            <li>uPVC windows &amp; composite door</li>
-            <li>Full electrical fit-out</li>
-            <li>Plumbing, bathroom &amp; kitchen</li>
-            <li>Internal plastering &amp; painting</li>
-            <li>Help with the council notification</li>
-          </ul>
-          <a class="pkg-btn" href="#contact" onclick="quoteForService('Garden Unit — Solid Block (Most Popular)')">Get a Quote →</a>
-        </div>
-      </article>
-
-      <article class="pkg-card pkg-premium reveal">
-        <div class="pkg-media">
-          <img src="images/garden-unit.webp" width="1000" height="667" alt="Garden home with a metal roof and timber cladding" loading="lazy" decoding="async">
-          <span class="img-badge">Premium</span>
-        </div>
-        <div class="pkg-body">
-          <span class="pkg-icon" aria-hidden="true">⭐</span>
-          <h4>Premium Block</h4>
-          <div class="pkg-sub">High spec · best finishes · ready to move into</div>
-          <div class="pkg-price">
-            <span class="pkg-from">From</span>
-            <span class="pkg-num">€99,000</span>
-            <span class="pkg-note">fully finished · turnkey</span>
-          </div>
-          <ul class="pkg-list">
-            <li>Solid block premium construction</li>
-            <li>High-spec external finish of choice</li>
-            <li>Triple-glazed windows</li>
-            <li>Composite front door</li>
-            <li>Fully fitted kitchen included</li>
-            <li>Premium bathroom fit-out</li>
-            <li>Underfloor heating option</li>
-            <li>Help with the council notification</li>
-          </ul>
-          <a class="pkg-btn outline" href="#contact" onclick="quoteForService('Garden Unit — Premium Block Build')">Get a Quote →</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="garden-note reveal">
-      <p>All prices are indicative and subject to site survey. <strong>Site visits and quotes are always free.</strong> Prices may vary based on ground conditions, access, and finish specifications. Ask us to arrange a free site visit.</p>
-    </div>
+<section class="stone" id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">Reviews</div>
+    <h2>What customers say</h2>
+    <div class="ph">Google reviews will go here once real reviews exist. None are shown until then.</div>
   </div>
 </section>
 
-<section class="bg-cream" id="areas">
-  <div class="container">
-    <div class="reveal" style="text-align:center;margin-bottom:40px;">
-      <div class="sec-tag" style="text-align:center;">Areas We Cover</div>
-      <h2>Local. <em>Reliable.</em> On Your Doorstep.</h2>
-      <p class="sec-sub" style="margin:0 auto;text-align:center;">Based in the heart of Meath — covering Meath, Cavan and Louth with a full team of experienced local tradespeople.</p>
+<section class="gh" id="garden-units">
+  <div class="wrap">
+    <div class="eyebrow">Garden homes</div>
+    <h2>A home in your back garden, within the 2026 rules.</h2>
+    <p class="intro">EASY Property Services builds garden homes and granny flats in block, timber frame or steel frame, from foundations to the front door. A detached house in the rear garden can be exempt under Class 3A (S.I. No. 340 of 2026) only when the conditions are met, including living with the main house and no short-term letting. We look at the site with you first. Check with your local council before you rely on the exemption.</p>
+    <div class="pk">
+      <div><b>€59,000</b><span>Timber frame</span></div>
+      <div><b>€79,000</b><span>Solid block</span></div>
+      <div><b>€99,000</b><span>Premium block</span></div>
     </div>
-    <div class="areas-grid reveal">
-      <div class="area-card">
-        <div class="area-dot"></div>
-        <h3>Co. Meath</h3>
-        <p><a href="property-maintenance-navan.html">Navan</a> · <a href="property-maintenance-trim.html">Trim</a> · <a href="property-maintenance-kells.html">Kells</a> · Dunboyne · <a href="property-maintenance-ashbourne.html">Ashbourne</a> · Ratoath · Dunshaughlin · Laytown · Slane · Nobber</p>
-      </div>
-      <div class="area-card">
-        <div class="area-dot"></div>
-        <h3>Co. Cavan</h3>
-        <p>Cavan Town · Virginia · Bailieborough · Oldcastle · Kingscourt · Cootehill · Belturbet</p>
-      </div>
-      <div class="area-card">
-        <div class="area-dot"></div>
-        <h3>Co. Louth</h3>
-        <p><a href="property-maintenance-drogheda.html">Drogheda</a> · Dundalk · Ardee · Carlingford · Dunleer · Castlebellingham · Termonfeckin</p>
-      </div>
-    </div>
-    <div class="areas-cta reveal">
-      <p>Not sure if we cover your area? Send a quote request and we'll let you know straight away.</p>
-      <a href="#contact" class="btn-primary" onclick="setEnquiry('quote')">Check Your Area →</a>
-    </div>
-  </div>
-</section>
-
-<section id="why-us">
-  <div class="container">
-    <div class="reveal" style="text-align:center;margin-bottom:48px;">
-      <div class="sec-tag" style="text-align:center;">Why Choose Us</div>
-      <h2>Why People Choose <em>EASY Property Services</em></h2>
-    </div>
-    <div class="why-grid">
-      <article class="why-card reveal">
-        <div class="why-num" aria-hidden="true">01</div>
-        <h3>20+ Years Experience</h3>
-        <p>We've been building and maintaining properties across Meath and the midlands for over two decades. Real experience, real results.</p>
+    <a class="btn p" href="#contact" onclick="quoteForService('Garden home / granny flat')">Check if my garden qualifies</a>
+    <p class="note">“From” prices, subject to site survey. A steel-frame garden home is quoted from the same form. <a href="garden-homes.html">Read the Class 3A guide</a>.</p>
+    <div class="pkgs">
+      <article class="pkg">
+        <h3>Timber frame</h3>
+        <ul>
+          <li>6-inch timber stud frame</li>
+          <li>Full external render finish</li>
+          <li>100mm cavity insulation</li>
+          <li>uPVC windows and doors</li>
+          <li>Electrics and LED lighting</li>
+          <li>Plumbing and bathroom fit-out</li>
+          <li>Internal plastering and painting</li>
+          <li>Help with the council notification</li>
+        </ul>
+        <a href="#contact" onclick="quoteForService('Garden Unit — Timber Frame')">Get a quote →</a>
       </article>
-      <article class="why-card reveal">
-        <div class="why-num" aria-hidden="true">02</div>
-        <h3>Free Quotes, No Obligation</h3>
-        <p>We'll come out, look at the job, and give you a clear written price. No guesswork. No hidden charges. You decide if you want to go ahead.</p>
+      <article class="pkg">
+        <h3>Solid block</h3>
+        <ul>
+          <li>Solid block and cavity wall</li>
+          <li>External render or brick finish</li>
+          <li>Full cavity and floor insulation</li>
+          <li>uPVC windows and composite door</li>
+          <li>Full electrical fit-out</li>
+          <li>Plumbing, bathroom and kitchen</li>
+          <li>Internal plastering and painting</li>
+          <li>Help with the council notification</li>
+        </ul>
+        <a href="#contact" onclick="quoteForService('Garden Unit — Solid Block (Most Popular)')">Get a quote →</a>
       </article>
-      <article class="why-card reveal">
-        <div class="why-num" aria-hidden="true">03</div>
-        <h3>One Team. All Trades.</h3>
-        <p>Stop chasing five different tradespeople. Send one quote request and we coordinate everything — roofers, blocklayers, electricians, plumbers.</p>
-      </article>
-      <article class="why-card reveal">
-        <div class="why-num" aria-hidden="true">04</div>
-        <h3>Your Local Team</h3>
-        <p>We're not a faceless national company. We live and work in the same towns. Our reputation in the community matters to us.</p>
-      </article>
-      <article class="why-card reveal">
-        <div class="why-num" aria-hidden="true">05</div>
-        <h3>Fair, Transparent Pricing</h3>
-        <p>Clear prices before any work starts. No inflated day rates, no surprise extras. What we quote is what you pay.</p>
+      <article class="pkg">
+        <h3>Premium block</h3>
+        <ul>
+          <li>Solid block premium construction</li>
+          <li>High-spec external finish of choice</li>
+          <li>Triple-glazed windows</li>
+          <li>Composite front door</li>
+          <li>Fully fitted kitchen</li>
+          <li>Premium bathroom fit-out</li>
+          <li>Underfloor heating option</li>
+          <li>Help with the council notification</li>
+        </ul>
+        <a href="#contact" onclick="quoteForService('Garden Unit — Premium Block Build')">Get a quote →</a>
       </article>
     </div>
   </div>
 </section>
 
 <!-- GALLERY: replace these photos with Andy's own job photos.
-     Drop WebP files in images/ and update the src, width, height and alt.
-     The three files below are the pictures already on the site, kept until real job photos are ready. -->
+     Drop WebP or JPEG files in images/ and update the src, width, height and alt.
+     hero.jpg, g1.jpg and g2.jpg are the mock-up pictures, kept until real job photos are ready. -->
 <section id="gallery">
-  <div class="container">
-    <div class="reveal">
-      <div class="sec-tag">Photos</div>
-      <h2>Garden home pictures</h2>
-      <p class="sec-sub">These are the pictures currently on the site. They will be swapped for EASY Property Services job photos when those are ready.</p>
-    </div>
-    <div class="gallery-grid reveal">
+  <div class="wrap">
+    <div class="eyebrow">Recent work</div>
+    <h2>Before &amp; after</h2>
+    <div class="gal">
       <figure>
-        <img src="images/garden-unit.webp" width="1000" height="667" alt="Single-storey garden home with a covered deck" loading="lazy" decoding="async">
-        <figcaption>Garden home with a covered deck. Placeholder until a job photo is added.</figcaption>
+        <img src="images/g1.jpg" width="900" height="590" alt="Timber and black-clad garden building, placeholder photo" loading="lazy" decoding="async">
+        <figcaption>Placeholder photo, not a finished job yet.</figcaption>
       </figure>
       <figure>
-        <img src="images/package-timber.webp" width="800" height="524" alt="Timber garden home with vertical cladding and a covered porch" loading="lazy" decoding="async">
-        <figcaption>Timber-clad garden home. Placeholder until a job photo is added.</figcaption>
+        <img src="images/g2.jpg" width="900" height="472" alt="Dark metal-clad garden building, placeholder photo" loading="lazy" decoding="async">
+        <figcaption>Placeholder photo, not a finished job yet.</figcaption>
       </figure>
       <figure>
-        <img src="images/package-block.webp" width="800" height="420" alt="Dark timber garden home with large windows" loading="lazy" decoding="async">
-        <figcaption>Garden home with large windows. Placeholder until a job photo is added.</figcaption>
+        <img src="images/garden-unit.webp" width="1000" height="667" alt="Garden home with a pale metal roof, placeholder photo" loading="lazy" decoding="async">
+        <figcaption>Placeholder photo, not a finished job yet.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/package-timber.webp" width="800" height="524" alt="Timber garden home with a covered porch, placeholder photo" loading="lazy" decoding="async">
+        <figcaption>Placeholder photo, not a finished job yet.</figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section class="bg-cream" id="faq">
-  <div class="container">
-    <div class="reveal">
-      <div class="sec-tag">Questions</div>
-      <h2>Common questions</h2>
+<section class="stone" id="how">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>Three simple steps</h2>
+    <div class="steps">
+      <div><span class="n">1</span><b>Tell us the job</b>Quote form or callback request.</div>
+      <div><span class="n">2</span><b>Free site visit</b>We come out and take a look, usually within 48 hours.</div>
+      <div><span class="n">3</span><b>Clear written price</b>No surprises. You decide. We reply to the form within 24 hours.</div>
     </div>
-    <div class="faq-list reveal">
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="eyebrow">Areas</div>
+    <h2>Local to Navan</h2>
+    <p style="color:var(--mute);margin-bottom:12px;">EASY Property Services is based in Navan and covers Co. Meath, Co. Cavan and Co. Louth.</p>
+    <div class="towns">
+      <a href="property-maintenance-navan.html">Navan</a>
+      <a href="property-maintenance-trim.html">Trim</a>
+      <a href="property-maintenance-kells.html">Kells</a>
+      <a href="property-maintenance-ashbourne.html">Ashbourne</a>
+      <span>Dunboyne</span>
+      <span>Ratoath</span>
+      <span>Dunshaughlin</span>
+      <span>Laytown</span>
+      <span>Slane</span>
+      <span>Nobber</span>
+      <span>Cavan Town</span>
+      <span>Virginia</span>
+      <span>Bailieborough</span>
+      <span>Kingscourt</span>
+      <a href="property-maintenance-drogheda.html">Drogheda</a>
+      <span>Dundalk</span>
+      <span>Ardee</span>
+      <span>Termonfeckin</span>
+    </div>
+  </div>
+</section>
+
+<section id="why-us">
+  <div class="wrap">
+    <div class="eyebrow">Why us</div>
+    <h2>Why people choose EASY Property Services</h2>
+    <div class="why">
+      <article>
+        <h3>20+ years experience</h3>
+        <p>We've been building and maintaining properties across Meath and the midlands for over two decades. Real experience, real results.</p>
+      </article>
+      <article>
+        <h3>Free quotes, no obligation</h3>
+        <p>We'll come out, look at the job, and give you a clear written price. No guesswork. No hidden charges. You decide if you want to go ahead.</p>
+      </article>
+      <article>
+        <h3>One team. All trades.</h3>
+        <p>Stop chasing five different tradespeople. Send one quote request and we coordinate roofers, blocklayers, electricians and plumbers.</p>
+      </article>
+      <article>
+        <h3>Your local team</h3>
+        <p>We're not a faceless national company. We live and work in the same towns. Our reputation in the community matters to us.</p>
+      </article>
+      <article>
+        <h3>Fair, transparent pricing</h3>
+        <p>Clear prices before any work starts. No inflated day rates, no surprise extras. What we quote is what you pay.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>Common questions</h2>
+    <div class="faq">
       <details>
         <summary>Where does EASY Property Services work?</summary>
         <p>EASY Property Services is based in Navan, Co. Meath. The site lists work across Co. Meath, Co. Cavan and Co. Louth, including <a href="property-maintenance-navan.html">Navan</a>, <a href="property-maintenance-trim.html">Trim</a>, <a href="property-maintenance-kells.html">Kells</a>, <a href="property-maintenance-ashbourne.html">Ashbourne</a> and <a href="property-maintenance-drogheda.html">Drogheda</a>.</p>
@@ -805,172 +509,114 @@ section[id]{scroll-margin-top:80px;}
   </div>
 </section>
 
-<section class="instagram" aria-label="Instagram">
-  <div class="container" style="text-align:center;">
-    <div class="sec-tag">Follow Our Work</div>
-    <h2 class="light">See Every Job We Do</h2>
-    <p class="insta-lead">Real jobs. Real results. Follow us on Instagram for before &amp; afters, work in progress and finished projects across Meath, Cavan and Louth.</p>
-    <a href="https://www.instagram.com/easy_property_services" target="_blank" rel="noopener" class="insta-follow">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      Follow @easy_property_services
-    </a>
-  </div>
-</section>
-
-<section class="bg-dark" id="contact">
-  <div class="container">
-    <div class="contact-grid">
-      <div class="reveal">
-        <div class="sec-tag">Get In Touch</div>
-        <h2 class="light">Let's Get Your<br><em>Job Sorted.</em></h2>
-        <p class="sec-sub light">Free quote, no obligation. We'll come out and take a look — usually within 48 hours.</p>
-        <div class="contact-info">
-          <!-- BUSINESS PHONE
-               No number is published. When a business phone is ready, uncomment this block
-               and replace the placeholders. Keep personal mobiles off the site.
-          <div class="ci">
-            <div class="ci-icon" aria-hidden="true">📞</div>
-            <div><strong>Phone</strong><span><a href="tel:+353XXXXXXXXX">0XX XXX XXXX</a></span></div>
-          </div>
-          -->
-          <div class="ci">
-            <div class="ci-icon" aria-hidden="true">📞</div>
-            <div>
-              <strong>Request a callback</strong>
-              <span>Leave your name, number and a time that suits. We'll ring you back.</span>
-              <a class="btn-primary callback-inline" href="#callback-btn" onclick="setEnquiry('callback')">Request a Callback</a>
-            </div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon" aria-hidden="true">✉️</div>
-            <div><strong>Email</strong><span><a href="mailto:info@easyproperty.ie">info@easyproperty.ie</a></span></div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon" aria-hidden="true">📍</div>
-            <div><strong>Based In</strong><span>Navan, Co. Meath, Ireland</span></div>
-          </div>
-          <div class="ci">
-            <div class="ci-icon" aria-hidden="true">🕐</div>
-            <div><strong>Hours</strong><span>Mon–Fri 7am–6pm · Sat 8am–2pm</span></div>
-          </div>
+<section class="form-wrap" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Free quote</div>
+    <div class="form-box">
+      <h2 id="form-heading">Tell us about your job</h2>
+      <p class="form-note" id="form-note">Fill in the form and we'll be in touch within 24 hours. Use “Request a Callback” if you'd rather we ring you. Hours are Mon–Fri 7am–6pm and Sat 8am–2pm.</p>
+      <div class="fs-success" id="fs-success" role="status">✓ Message sent! We'll be in touch within 24 hours.</div>
+      <div class="fs-error" id="fs-error" role="alert"></div>
+      <!-- BUSINESS PHONE
+           No number is published. When a business phone is ready, add it in one place
+           and do not put a personal mobile on the site.
+      -->
+      <form id="quote-form" action="https://formspree.io/f/mojbnqrw" method="POST" accept-charset="UTF-8">
+        <div class="form-row">
+          <div class="fg"><label for="quote-name">Your name *</label><input id="quote-name" type="text" name="name" autocomplete="name" placeholder="Your name" required></div>
+          <div class="fg"><label for="quote-phone">Phone number *</label><input id="quote-phone" type="tel" name="phone" autocomplete="tel" placeholder="Your mobile number" required></div>
         </div>
-      </div>
-      <div class="reveal">
-        <div class="form-box">
-          <h3 id="form-heading">Request a Free Quote</h3>
-          <p class="form-note" id="form-note">Fill in the form and we'll be in touch within 24 hours. Use “Request a Callback” if you'd rather we ring you.</p>
-          <div class="fs-success" id="fs-success" role="status">✓ Message sent! We'll be in touch within 24 hours.</div>
-          <div class="fs-error" id="fs-error" role="alert"></div>
-          <form id="quote-form" action="https://formspree.io/f/mojbnqrw" method="POST" accept-charset="UTF-8">
-            <div class="form-row">
-              <div class="fg"><label for="quote-name">Your Name *</label><input id="quote-name" type="text" name="name" autocomplete="name" placeholder="Your name" required></div>
-              <div class="fg"><label for="quote-phone">Phone Number *</label><input id="quote-phone" type="tel" name="phone" autocomplete="tel" placeholder="Your mobile number" required></div>
-            </div>
-            <div class="fg"><label for="quote-email">Email Address</label><input id="quote-email" type="email" name="email" autocomplete="email" placeholder="Your email"></div>
-            <div class="fg"><label for="quote-area">Your Town / Area *</label><input id="quote-area" type="text" name="area" autocomplete="address-level2" placeholder="e.g. Navan, Co. Meath" required></div>
-            <div class="fg">
-              <label for="job-type-select">Type of Job *</label>
-              <select name="job_type" id="job-type-select" required>
-                <option value="">-- Select job type --</option>
-                <option>Property Maintenance</option>
-                <option>Roof Repair / Replacement</option>
-                <option>Gutters / Fascia / Soffit</option>
-                <option>Extension / Renovation</option>
-                <option>Attic Conversion</option>
-                <option>Garden home / granny flat</option>
-                <option>Garden Unit — Timber Frame</option>
-                <option>Garden Unit — Steel Frame</option>
-                <option>Garden Unit — Solid Block (Most Popular)</option>
-                <option>Garden Unit — Premium Block Build</option>
-                <option>Driveway / Patio</option>
-                <option>Painting (Interior / Exterior)</option>
-                <option>Bathroom / Kitchen Renovation</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="fg">
-              <label for="preferred-time">Preferred callback time</label>
-              <select name="preferred_time" id="preferred-time">
-                <option value="">No preference</option>
-                <option>Morning (7am–12pm)</option>
-                <option>Afternoon (12pm–4pm)</option>
-                <option>Late afternoon (4pm–6pm)</option>
-                <option>Saturday morning (8am–2pm)</option>
-              </select>
-            </div>
-            <div class="fg">
-              <label for="hear-about">How did you hear about us?</label>
-              <select name="hear_about" id="hear-about">
-                <option value="">Optional</option>
-                <option>Google search</option>
-                <option>Facebook</option>
-                <option>Instagram</option>
-                <option>Word of mouth / referral</option>
-                <option>Saw our van or sign</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="fg"><label for="quote-message">Tell Us About the Job</label><textarea id="quote-message" name="message" placeholder="Size, condition, and anything that would help us quote accurately."></textarea></div>
-            <div class="hp" aria-hidden="true">
-              <label for="gotcha">Leave blank</label>
-              <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
-            </div>
-            <input type="hidden" name="_subject" id="form-subject" value="Enquiry from easyproperty.ie">
-            <input type="hidden" name="page" id="lead-page" data-path="/" value="/">
-            <input type="hidden" name="utm_source" id="utm_source" value="">
-            <input type="hidden" name="utm_medium" id="utm_medium" value="">
-            <input type="hidden" name="utm_campaign" id="utm_campaign" value="">
-            <input type="hidden" name="utm_term" id="utm_term" value="">
-            <input type="hidden" name="utm_content" id="utm_content" value="">
-            <button type="submit" class="btn-primary" id="submit-btn" name="enquiry_type" value="Free quote">Send My Quote Request →</button>
-            <button type="submit" class="btn-callback" id="callback-btn" name="enquiry_type" value="Callback request">Request a Callback</button>
-            <p class="privacy-note">By sending this form you agree we can contact you about the enquiry. Your details go to EASY Property Services through Formspree. We don't store them in this browser. GoatCounter counts visits without cookies. <a href="privacy.html">Privacy notice</a>.</p>
-          </form>
+        <div class="fg"><label for="quote-email">Email address</label><input id="quote-email" type="email" name="email" autocomplete="email" placeholder="Your email"></div>
+        <div class="fg"><label for="quote-area">Your town / area *</label><input id="quote-area" type="text" name="area" autocomplete="address-level2" placeholder="e.g. Navan, Co. Meath" required></div>
+        <div class="fg">
+          <label for="job-type-select">Type of job *</label>
+          <select name="job_type" id="job-type-select" required>
+            <option value="">-- Select job type --</option>
+            <option>Property Maintenance</option>
+            <option>Roof Repair / Replacement</option>
+            <option>Gutters / Fascia / Soffit</option>
+            <option>Extension / Renovation</option>
+            <option>Attic Conversion</option>
+            <option>Garden home / granny flat</option>
+            <option>Garden Unit — Timber Frame</option>
+            <option>Garden Unit — Steel Frame</option>
+            <option>Garden Unit — Solid Block (Most Popular)</option>
+            <option>Garden Unit — Premium Block Build</option>
+            <option>Driveway / Patio</option>
+            <option>Painting (Interior / Exterior)</option>
+            <option>Bathroom / Kitchen Renovation</option>
+            <option>Other</option>
+          </select>
         </div>
-      </div>
+        <div class="fg">
+          <label for="preferred-time">Preferred callback time</label>
+          <select name="preferred_time" id="preferred-time">
+            <option value="">No preference</option>
+            <option>Morning (7am–12pm)</option>
+            <option>Afternoon (12pm–4pm)</option>
+            <option>Late afternoon (4pm–6pm)</option>
+            <option>Saturday morning (8am–2pm)</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="hear-about">How did you hear about us?</label>
+          <select name="hear_about" id="hear-about">
+            <option value="">Optional</option>
+            <option>Google search</option>
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>Word of mouth / referral</option>
+            <option>Saw our van or sign</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label for="quote-message">Tell us about the job</label><textarea id="quote-message" name="message" placeholder="Size, condition, and anything that would help us quote accurately."></textarea></div>
+        <div class="hp" aria-hidden="true">
+          <label for="gotcha">Leave blank</label>
+          <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="hidden" name="_subject" id="form-subject" value="Enquiry from easyproperty.ie">
+        <input type="hidden" name="page" id="lead-page" data-path="/" value="/">
+        <input type="hidden" name="utm_source" id="utm_source" value="">
+        <input type="hidden" name="utm_medium" id="utm_medium" value="">
+        <input type="hidden" name="utm_campaign" id="utm_campaign" value="">
+        <input type="hidden" name="utm_term" id="utm_term" value="">
+        <input type="hidden" name="utm_content" id="utm_content" value="">
+        <button type="submit" class="btn p" id="submit-btn" name="enquiry_type" value="Free quote">Send my request</button>
+        <button type="submit" class="btn-callback" id="callback-btn" name="enquiry_type" value="Callback request">Request a callback</button>
+        <p class="privacy-note">By sending this form you agree we can contact you about the enquiry. Your details go to EASY Property Services through Formspree. We don't store them in this browser. GoatCounter counts visits without cookies. <a href="privacy.html">Privacy notice</a>.</p>
+      </form>
     </div>
   </div>
 </section>
 </main>
-
 <footer>
-  <div class="footer-inner">
-    <div class="footer-logo"><span>E</span>ASY Property Services</div>
-    <div class="footer-links">
-      <a href="#services">Services</a>
-      <a href="garden-homes.html">Garden Homes</a>
-      <a href="property-maintenance-navan.html">Navan</a>
-      <a href="property-maintenance-trim.html">Trim</a>
-      <a href="property-maintenance-kells.html">Kells</a>
-      <a href="property-maintenance-ashbourne.html">Ashbourne</a>
-      <a href="property-maintenance-drogheda.html">Drogheda</a>
-      <a href="#areas">Areas</a>
-      <a href="#why-us">Why Us</a>
-      <a href="#contact">Contact</a>
-      <a href="privacy.html">Privacy</a>
-    </div>
-    <div class="footer-social">
-      <a href="https://www.instagram.com/easy_property_services" target="_blank" rel="noopener" class="social-btn insta-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-        @easy_property_services
-      </a>
-      <a href="https://www.facebook.com/easypropertyservices" target="_blank" rel="noopener" class="social-btn fb-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-        Facebook
-      </a>
-    </div>
-    <div class="footer-copy">© 2026 EASY Property Services · Navan · Meath · Cavan · Louth</div>
+  <div class="footer-logo"><span>E</span>ASY Property Services</div>
+  <p>Navan, Co. Meath · <a href="mailto:info@easyproperty.ie">info@easyproperty.ie</a></p>
+  <p>Mon–Fri 7am–6pm · Sat 8am–2pm</p>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="garden-homes.html">Garden homes</a>
+    <a href="property-maintenance-navan.html">Navan</a>
+    <a href="property-maintenance-trim.html">Trim</a>
+    <a href="property-maintenance-kells.html">Kells</a>
+    <a href="property-maintenance-ashbourne.html">Ashbourne</a>
+    <a href="property-maintenance-drogheda.html">Drogheda</a>
+    <a href="privacy.html">Privacy</a>
   </div>
+  <div class="footer-social">
+    <a href="https://www.instagram.com/easy_property_services" target="_blank" rel="noopener">Instagram</a>
+    ·
+    <a href="https://www.facebook.com/easypropertyservices" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p style="margin-top:10px;">© 2026 EASY Property Services · Navan · Meath · Cavan · Louth</p>
 </footer>
-
 <div class="mobile-bar" role="navigation" aria-label="Quick contact">
-  <a class="btn-primary" href="#contact" onclick="setEnquiry('quote')">Get a quote</a>
-  <a class="btn-outline" href="#callback-btn" onclick="setEnquiry('callback')">Request a callback</a>
+  <a class="btn p" href="#contact" onclick="setEnquiry('quote')">Free quote</a>
+  <a class="btn s" href="#callback-btn" onclick="setEnquiry('callback')">Callback</a>
 </div>
-
 <script src="enquiry.js"></script>
 <!-- GoatCounter reads location.search as the campaign query, including UTM parameters, even when the canonical URL has no query string. Leave this script in place on UTM links. -->
 <script data-goatcounter="https://easyproperty.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-
 </body>
 </html>
