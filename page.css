@@ -26,7 +26,7 @@ nav{position:sticky;top:0;left:0;right:0;z-index:100;min-height:64px;display:fle
 .page-hero{background:var(--slate);color:#fff;padding:40px 24px 48px;}
 .page-hero .crumb{font-size:14px;color:rgba(255,255,255,0.86);margin-bottom:14px;}
 .page-hero .crumb a{color:var(--on-dark);}
-h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,6vw,60px);font-weight:900;line-height:0.98;letter-spacing:-0.5px;color:#fff;max-width:18ch;}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,6vw,60px);font-weight:900;line-height:0.98;letter-spacing:-0.5px;color:#fff;max-width:22ch;}
 .lede{font-size:18px;color:rgba(255,255,255,0.92);max-width:42rem;margin-top:16px;}
 .hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
 .btn-primary,.btn-outline,.btn-callback{display:inline-flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:0.5px;text-transform:uppercase;text-decoration:none;border-radius:8px;cursor:pointer;}
