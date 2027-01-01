@@ -28,6 +28,7 @@
 <link rel="preload" href="fonts/barlow-condensed-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,10 +100,10 @@
 </div>
 <header class="page-hero">
   <p class="crumb"><a href="index.html">Home</a> · Small jobs</p>
-  <h1>Quote and booking for small maintenance jobs</h1>
-  <p class="lede">Tell us about gutters, fascia and soffit, a small roof repair, painting, fencing, doors, windows or an odd job. We work across Meath, Cavan and Louth. Hours are Monday to Friday 7am to 6pm and Saturday 8am to 2pm.</p>
+  <h1>Tell us about the job</h1>
+  <p class="lede">Pick the work, add a few details, and we will reply within 24 hours. We cover Meath, Cavan and Louth. Hours are Monday to Friday 7am to 6pm and Saturday 8am to 2pm.</p>
   <div class="hero-btns">
-    <a class="btn-primary" href="#booking">Start the form</a>
+    <a class="btn-primary" href="#booking">Start here</a>
     <a class="btn-outline" href="index.html#contact">Full quote form</a>
   </div>
 </header>
@@ -111,119 +112,142 @@
     <div class="note">
       <p>The figures on this page are a rough guide, not a fixed quote. The final price is after viewing. Site visits and quotes are free, and there is no obligation.</p>
     </div>
-    <form class="booking-form" id="booking-form" action="https://formspree.io/f/mojbnqrw" method="POST" accept-charset="UTF-8" enctype="multipart/form-data" novalidate>
-      <h2 id="booking">Send the job details</h2>
+
+    <form class="booking-form" id="booking-form" action="https://formspree.io/f/mojbnqrw" method="POST" accept-charset="UTF-8" enctype="multipart/form-data">
+      <p class="step-progress" id="step-progress">Step 1 of 3</p>
       <div class="fs-error" id="form-error" role="alert" hidden></div>
 
-      <div class="fg">
-        <label for="job-type">1. Job type *</label>
-        <select id="job-type" name="job_type" required aria-describedby="job-type-error">
-          <option value="">-- Select job type --</option>
-          <optgroup label="Gutters, fascia and soffit">
-            <option value="gutters-clean">Gutters — clean and minor repair</option>
-            <option value="gutters-replace">Gutters — full replacement</option>
-            <option value="fascia-soffit">Fascia and soffit replacement</option>
-            <option value="gutters-fascia">Gutters, fascia and soffit (full set)</option>
-          </optgroup>
-          <optgroup label="Small roof repairs">
-            <option value="roof-repair">Small roof repair / patch</option>
-            <option value="leadwork">Lead flashing / valley lead</option>
-            <option value="ridging">Ridge tiles / capping</option>
-            <option value="chimney-repair">Chimney repointing / flashing</option>
-          </optgroup>
-          <optgroup label="Painting">
-            <option value="painting-room">Interior painting — per room</option>
-            <option value="painting-interior">Interior painting — full house</option>
-            <option value="painting-exterior">Exterior painting</option>
-          </optgroup>
-          <optgroup label="Fencing">
-            <option value="fencing-timber">Fencing — timber panel</option>
-            <option value="fencing-block">Fencing — block or brick pillars</option>
-          </optgroup>
-          <optgroup label="Doors and windows">
-            <option value="door-internal">Internal door (supply and fit)</option>
-            <option value="door-external">External door (supply and fit)</option>
-            <option value="windows-replace">Window replacement (per window)</option>
-          </optgroup>
-          <optgroup label="General repairs">
-            <option value="power-wash">Power washing</option>
-            <option value="plastering-room">Plastering — per room</option>
-            <option value="handyman">General repairs and odd jobs</option>
-            <option value="other-small">Other small repair</option>
-          </optgroup>
-        </select>
-        <p class="field-error" id="job-type-error" hidden></p>
-      </div>
+      <section class="step is-active" id="step-1" data-step="1" aria-labelledby="booking">
+        <h2 id="booking">What job do you need?</h2>
+        <p class="form-note booking-lead">Tap a job. The rough price guide appears straight away.</p>
+        <fieldset class="job-pick">
+          <legend class="skip-legend">Job type</legend>
+          <p class="job-group">Gutters, fascia and soffit</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Gutters — clean and minor repair" data-key="gutters-clean"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="#E8620A" stroke-width="2.2" d="M4 12h18v6H10v8"/><path fill="#1F2A33" d="M22 10h6v10h-6z"/></svg></span><span class="job-name">Gutters — clean and minor repair</span><span class="job-from">from EUR 160</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Gutters — full replacement" data-key="gutters-replace"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="#E8620A" stroke-width="2.2" d="M4 12h18v6H10v8"/><path fill="#1F2A33" d="M22 10h6v10h-6z"/></svg></span><span class="job-name">Gutters — full replacement</span><span class="job-from">from EUR 900</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Fascia and soffit replacement" data-key="fascia-soffit"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M4 8h24v5H4z"/><path fill="#E8620A" d="M6 15h20v4H6z"/><path fill="#1F2A33" d="M8 21h16v4H8z"/></svg></span><span class="job-name">Fascia and soffit replacement</span><span class="job-from">from EUR 1,400</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Gutters, fascia and soffit (full set)" data-key="gutters-fascia"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M4 7h24v4H4z"/><path fill="none" stroke="#E8620A" stroke-width="2.2" d="M5 16h16v5H11v6"/></svg></span><span class="job-name">Gutters, fascia and soffit (full set)</span><span class="job-from">from EUR 2,200</span></label>
+          </div>
+          <p class="job-group">Roof repairs</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Small roof repair / patch" data-key="roof-repair"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M16 5l13 11H3z"/><path fill="#1F2A33" d="M8 16h16v11H8z"/></svg></span><span class="job-name">Small roof repair / patch</span><span class="job-from">from EUR 450</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Lead flashing / valley lead" data-key="leadwork"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M16 5l13 11H3z"/><path fill="none" stroke="#1F2A33" stroke-width="2.2" d="M16 16v11"/></svg></span><span class="job-name">Lead flashing / valley lead</span><span class="job-from">from EUR 350</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Ridge tiles / capping" data-key="ridging"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M16 6l12 10H4z"/><path fill="#1F2A33" d="M6 16h20v3H6z"/></svg></span><span class="job-name">Ridge tiles / capping</span><span class="job-from">from EUR 600</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Chimney repointing / flashing" data-key="chimney-repair"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M6 16L16 7l10 9v11H6z"/><path fill="#1F2A33" d="M20 6h5v8h-5z"/></svg></span><span class="job-name">Chimney repointing / flashing</span><span class="job-from">from EUR 350</span></label>
+          </div>
+          <p class="job-group">Painting</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Interior painting — per room" data-key="painting-room"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M8 6h12v8H8z"/><path fill="#E8620A" d="M20 8h5v5h-5zM13 14h3v12h-3z"/></svg></span><span class="job-name">Interior painting — per room</span><span class="job-from">from EUR 380</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Interior painting — full house" data-key="painting-interior"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M8 6h12v8H8z"/><path fill="#E8620A" d="M20 8h5v5h-5zM13 14h3v12h-3z"/></svg></span><span class="job-name">Interior painting — full house</span><span class="job-from">from EUR 3,200</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Exterior painting" data-key="painting-exterior"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M16 5l12 10H4z"/><path fill="#1F2A33" d="M8 15h16v12H8z"/></svg></span><span class="job-name">Exterior painting</span><span class="job-from">from EUR 3,500</span></label>
+          </div>
+          <p class="job-group">Fencing</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Fencing — timber panel" data-key="fencing-timber"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M6 8h3v18H6zm8 0h3v18h-3zm8 0h3v18h-3z"/><path fill="#E8620A" d="M5 13h22v3H5zm0 7h22v3H5z"/></svg></span><span class="job-name">Fencing — timber panel</span><span class="job-from">from EUR 900</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Fencing — block or brick pillars" data-key="fencing-block"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M5 8h6v18H5zm16 0h6v18h-6z"/><path fill="#E8620A" d="M12 14h8v3h-8zm0 6h8v3h-8z"/></svg></span><span class="job-name">Fencing — block or brick pillars</span><span class="job-from">from EUR 2,200</span></label>
+          </div>
+          <p class="job-group">Doors and windows</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Internal door (supply and fit)" data-key="door-internal"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="#1F2A33" stroke-width="2.2" d="M9 5h14v22H9z"/><circle fill="#E8620A" cx="20" cy="16" r="1.6"/></svg></span><span class="job-name">Internal door (supply and fit)</span><span class="job-from">from EUR 350</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="External door (supply and fit)" data-key="door-external"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M8 5h16v22H8z"/><path fill="#E8620A" d="M11 8h10v7H11z"/><circle fill="#fff" cx="20" cy="19" r="1.4"/></svg></span><span class="job-name">External door (supply and fit)</span><span class="job-from">from EUR 1,200</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Window replacement (per window)" data-key="windows-replace"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="none" stroke="#1F2A33" stroke-width="2.2" d="M6 6h20v20H6zM16 6v20M6 16h20"/></svg></span><span class="job-name">Window replacement (per window)</span><span class="job-from">from EUR 650</span></label>
+          </div>
+          <p class="job-group">General repairs</p>
+          <div class="job-grid">
+            <label class="job-tile"><input type="radio" name="job_type" value="Power washing" data-key="power-wash"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M6 18h10l3-6h5v4h-3l-2 4H6z"/><path fill="none" stroke="#E8620A" stroke-width="2" d="M22 10c3 1 5 3 6 6M21 14c2 1 3 2 4 4"/></svg></span><span class="job-name">Power washing</span><span class="job-from">from EUR 180</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Plastering — per room" data-key="plastering-room"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#1F2A33" d="M6 8h20v4H6z"/><path fill="#E8620A" d="M8 14h16v12H8z"/></svg></span><span class="job-name">Plastering — per room</span><span class="job-from">from EUR 450</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="General repairs and odd jobs" data-key="handyman"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M7 20l9-9 3 3-9 9H7z"/><path fill="#1F2A33" d="M18 8l6 6-2 2-6-6z"/></svg></span><span class="job-name">General repairs and odd jobs</span><span class="job-from">from EUR 400 per day</span></label>
+            <label class="job-tile"><input type="radio" name="job_type" value="Other small repair" data-key="other-small"><span class="job-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path fill="#E8620A" d="M16 5l11 9v13H5V14z"/><path fill="#fff" d="M13 18h6v9h-6z"/></svg></span><span class="job-name">Other small repair</span><span class="job-from">Price after viewing</span></label>
+          </div>
+        </fieldset>
+        <p class="field-error" id="job-type-error" role="alert" hidden></p>
+        <div class="note price-guide" id="price-guide" aria-live="polite">
+          <p class="guide-wait">Choose a job to see a rough price guide.</p>
+        </div>
+        <input type="hidden" name="price_guide" id="price-guide-field" value="">
+        <input type="hidden" name="job_type_key" id="job-type-key" value="">
+      </section>
 
-      <div class="price-guide" id="price-guide" aria-live="polite">
-        <p class="guide-wait">Choose a job type to see a rough price guide.</p>
-      </div>
-      <input type="hidden" name="price_guide" id="price-guide-field" value="">
+      <section class="step" id="step-2" data-step="2" aria-labelledby="step-2-title">
+        <h2 id="step-2-title">Tell us a bit more</h2>
+        <p class="form-note booking-lead" id="step-2-job">Add a short description, photos if you have them, and a day that suits you.</p>
+        <div class="note price-guide" id="price-guide-step2" aria-live="polite"></div>
+        <div class="fg">
+          <label for="job-details">Describe the job *</label>
+          <textarea id="job-details" name="message" required aria-describedby="job-details-error" placeholder="What needs doing, roughly how big it is, and anything we should know before a visit."></textarea>
+          <p class="field-error" id="job-details-error" role="alert" hidden></p>
+        </div>
+        <div class="fg">
+          <label for="photos">Photos of the job</label>
+          <p class="field-hint" id="photos-hint">Optional. Add up to 5 images, each 5 MB or smaller. If photos cannot be attached, we will ask you to email them.</p>
+          <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="photos-hint photos-error">
+          <p class="field-error" id="photos-error" role="alert" hidden></p>
+          <ul class="photo-thumbs" id="photo-thumbs" aria-live="polite"></ul>
+        </div>
+        <div class="fg">
+          <label for="preferred-day">Preferred day *</label>
+          <p class="field-hint" id="day-hint">Monday to Saturday. We are closed on Sunday. Saturday visits are 8am to 2pm.</p>
+          <input id="preferred-day" name="preferred_day" type="date" required aria-describedby="day-hint preferred-day-error saturday-hint">
+          <p class="field-error" id="preferred-day-error" role="alert" hidden></p>
+          <p class="field-hint" id="saturday-hint" hidden>Saturday hours are 8am to 2pm, so a morning visit is the option that day.</p>
+        </div>
+        <fieldset class="fg time-pref">
+          <legend>Morning or afternoon (optional)</legend>
+          <label class="choice"><input type="radio" name="time_pref" id="pref-none" value="No preference" checked> No preference</label>
+          <label class="choice"><input type="radio" name="time_pref" id="pref-morning" value="Morning"> Morning</label>
+          <label class="choice"><input type="radio" name="time_pref" id="pref-afternoon" value="Afternoon"> Afternoon</label>
+        </fieldset>
+      </section>
 
-      <div class="fg">
-        <label for="job-details">2. Describe the job *</label>
-        <textarea id="job-details" name="message" required aria-describedby="job-details-error" placeholder="What needs doing, roughly how big it is, and anything we should know before a visit."></textarea>
-        <p class="field-error" id="job-details-error" hidden></p>
-      </div>
-
-      <div class="fg">
-        <label for="photos">3. Photos of the job</label>
-        <p class="field-hint" id="photos-hint">Optional. Add up to 5 images, each 5 MB or smaller.</p>
-        <input id="photos" name="photos" type="file" accept="image/*" multiple aria-describedby="photos-hint photos-error">
-        <p class="field-error" id="photos-error" hidden></p>
-        <ul class="photo-thumbs" id="photo-thumbs" aria-live="polite"></ul>
-      </div>
-
-      <div class="fg">
-        <label for="preferred-day">4. Preferred day *</label>
-        <p class="field-hint" id="day-hint">Monday to Saturday. We are closed on Sunday. Saturday visits are 8am to 2pm.</p>
-        <input id="preferred-day" name="preferred_day" type="date" required aria-describedby="day-hint preferred-day-error saturday-hint">
-        <p class="field-error" id="preferred-day-error" hidden></p>
-        <p class="field-hint" id="saturday-hint" hidden>Saturday hours are 8am to 2pm, so a morning visit is the option that day.</p>
-      </div>
-
-      <fieldset class="fg time-pref">
-        <legend>Morning or afternoon (optional)</legend>
-        <label class="choice"><input type="radio" name="time_pref" id="pref-none" value="No preference" checked> No preference</label>
-        <label class="choice"><input type="radio" name="time_pref" id="pref-morning" value="Morning"> Morning</label>
-        <label class="choice"><input type="radio" name="time_pref" id="pref-afternoon" value="Afternoon"> Afternoon</label>
-      </fieldset>
-
-      <div class="fg">
-        <label for="book-name">5. Your name *</label>
-        <input id="book-name" name="name" type="text" autocomplete="name" required aria-describedby="book-name-error">
-        <p class="field-error" id="book-name-error" hidden></p>
-      </div>
-      <div class="fg">
-        <label for="book-email">Email address *</label>
-        <input id="book-email" name="email" type="email" autocomplete="email" required aria-describedby="book-email-error">
-        <p class="field-error" id="book-email-error" hidden></p>
-      </div>
-      <div class="fg">
-        <label for="book-area">Town or area *</label>
-        <input id="book-area" name="area" type="text" autocomplete="address-level2" required placeholder="e.g. Navan, Co. Meath" aria-describedby="book-area-error">
-        <p class="field-error" id="book-area-error" hidden></p>
-      </div>
+      <section class="step" id="step-3" data-step="3" aria-labelledby="step-3-title">
+        <h2 id="step-3-title">Your details</h2>
+        <p class="form-note booking-lead">We will use these to reply about the job.</p>
+        <div class="fg">
+          <label for="book-name">Your name *</label>
+          <input id="book-name" name="name" type="text" autocomplete="name" required aria-describedby="book-name-error">
+          <p class="field-error" id="book-name-error" role="alert" hidden></p>
+        </div>
+        <div class="fg">
+          <label for="book-email">Email address *</label>
+          <input id="book-email" name="email" type="email" autocomplete="email" required aria-describedby="book-email-error">
+          <p class="field-error" id="book-email-error" role="alert" hidden></p>
+        </div>
+        <div class="fg">
+          <label for="book-area">Town or area *</label>
+          <input id="book-area" name="area" type="text" autocomplete="address-level2" required placeholder="e.g. Navan, Co. Meath" aria-describedby="book-area-error">
+          <p class="field-error" id="book-area-error" role="alert" hidden></p>
+        </div>
+        <p class="privacy-note booking-privacy">By sending this form you agree we can contact you about the enquiry. Your details go to EASY Property Services through Formspree. We don't store them in this browser. GoatCounter counts visits without cookies. <a href="privacy.html">Privacy notice</a>.</p>
+      </section>
 
       <div class="hp" aria-hidden="true">
         <label for="gotcha">Leave blank</label>
         <input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
       </div>
+      <input type="hidden" name="enquiry_type" value="Small jobs booking">
+      <input type="hidden" name="_subject" value="Small jobs booking from easyproperty.ie">
+      <input type="hidden" name="page" value="/small-jobs.html">
       <input type="hidden" name="utm_source" id="utm_source" value="">
       <input type="hidden" name="utm_medium" id="utm_medium" value="">
       <input type="hidden" name="utm_campaign" id="utm_campaign" value="">
       <input type="hidden" name="utm_term" id="utm_term" value="">
       <input type="hidden" name="utm_content" id="utm_content" value="">
 
-      <button type="submit" class="btn-primary" id="booking-submit">Send my request</button>
-      <p class="privacy-note booking-privacy">By sending this form you agree we can contact you about the enquiry. Your details go to EASY Property Services through Formspree. We don't store them in this browser. GoatCounter counts visits without cookies. <a href="privacy.html">Privacy notice</a>.</p>
+      <div class="step-nav" id="step-nav">
+        <button type="button" class="btn-outline step-back" id="step-back" hidden>Back</button>
+        <button type="button" class="btn-primary" id="step-next">Next</button>
+        <button type="submit" class="btn-primary" id="booking-submit">Send request</button>
+      </div>
     </form>
 
-    <div class="booking-thanks" id="booking-thanks" hidden tabindex="-1" role="status">
+    <div class="booking-thanks note" id="booking-thanks" hidden tabindex="-1" role="status">
+      <img src="assets/logo/icon.svg" alt="" width="48" height="60">
       <h2>Thank you</h2>
       <p>Your request has been sent. We will be in touch within 24 hours.</p>
+      <p>Site visits and quotes are free, and there is no obligation.</p>
       <p id="thanks-photos" hidden></p>
-      <p><a href="index.html">Back to the homepage</a></p>
+      <p><a class="btn-primary" href="index.html">Back to the homepage</a></p>
     </div>
   </div>
 </main>

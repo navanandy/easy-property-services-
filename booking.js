@@ -3,6 +3,7 @@ var BOOKING_FORM_URL = 'https://formspree.io/f/mojbnqrw';
 var MAX_PHOTOS = 5;
 var MAX_PHOTO_BYTES = 5 * 1024 * 1024;
 var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+var currentStep = 1;
 
 /* Prices copied from getDefaultRates() in https://navanandy.github.io/property-pricing-/ (index.html). */
 var JOB_GUIDES = {
@@ -48,6 +49,15 @@ function guideWording(job) {
   };
 }
 
+function selectedJobInput() {
+  return document.querySelector('input[name="job_type"]:checked');
+}
+
+function selectedJobKey() {
+  var input = selectedJobInput();
+  return input ? input.getAttribute('data-key') : '';
+}
+
 function todayISO() {
   var d = new Date();
   var m = String(d.getMonth() + 1).padStart(2, '0');
@@ -67,37 +77,56 @@ function setFieldError(id, message) {
   var input = document.getElementById(id);
   var err = document.getElementById(id + '-error');
   if (input) input.setAttribute('aria-invalid', message ? 'true' : 'false');
+  if (id === 'job-type') {
+    document.querySelectorAll('.job-tile').forEach(function (tile) {
+      tile.classList.toggle('is-invalid', !!message);
+    });
+  }
   if (err) {
     err.textContent = message || '';
     err.hidden = !message;
   }
 }
 
+function showSummary(message) {
+  var summary = document.getElementById('form-error');
+  if (!summary) return;
+  summary.hidden = !message;
+  summary.textContent = message || '';
+}
+
 function clearErrors() {
-  ['job-type', 'job-details', 'photos', 'preferred-day', 'time-pref', 'book-name', 'book-email', 'book-area'].forEach(function (id) {
+  ['job-type', 'job-details', 'photos', 'preferred-day', 'book-name', 'book-email', 'book-area'].forEach(function (id) {
     setFieldError(id, '');
   });
-  var summary = document.getElementById('form-error');
-  if (summary) {
-    summary.hidden = true;
-    summary.textContent = '';
-  }
+  showSummary('');
+}
+
+function guideMarkup(job) {
+  var wording = guideWording(job);
+  return '<p class="guide-kicker">Rough price guide</p><p class="guide-price">' + wording.headline + '</p><p class="guide-detail">' + wording.detail + '</p>';
 }
 
 function updatePriceGuide() {
-  var select = document.getElementById('job-type');
+  var key = selectedJobKey();
+  var job = JOB_GUIDES[key];
   var box = document.getElementById('price-guide');
+  var box2 = document.getElementById('price-guide-step2');
   var hidden = document.getElementById('price-guide-field');
-  if (!select || !box) return;
-  var job = JOB_GUIDES[select.value];
-  if (!select.value || !job) {
-    box.innerHTML = '<p class="guide-wait">Choose a job type to see a rough price guide.</p>';
+  var keyField = document.getElementById('job-type-key');
+  var step2Job = document.getElementById('step-2-job');
+  if (keyField) keyField.value = key;
+  if (!job) {
+    if (box) box.innerHTML = '<p class="guide-wait">Choose a job to see a rough price guide.</p>';
+    if (box2) box2.innerHTML = '';
     if (hidden) hidden.value = '';
     return;
   }
-  var wording = guideWording(job);
-  box.innerHTML = '<p class="guide-kicker">Rough price guide</p><p class="guide-price">' + wording.headline + '</p><p class="guide-detail">' + wording.detail + '</p>';
-  if (hidden) hidden.value = wording.headline + '. ' + wording.detail;
+  var html = guideMarkup(job);
+  if (box) box.innerHTML = html;
+  if (box2) box2.innerHTML = html;
+  if (hidden) hidden.value = guideWording(job).headline + '. ' + guideWording(job).detail;
+  if (step2Job) step2Job.textContent = job.label + '. Add a short description, photos if you have them, and a day that suits you.';
 }
 
 function updateSaturdayHint() {
@@ -172,47 +201,86 @@ function addPhotos(fileList) {
   setFieldError('photos', errors[0] || '');
 }
 
-function validateBooking() {
+function validateStep(step) {
   clearErrors();
   var firstInvalid = null;
   function fail(id, message) {
     setFieldError(id, message);
-    if (!firstInvalid) firstInvalid = document.getElementById(id);
+    if (!firstInvalid) firstInvalid = id === 'job-type' ? document.querySelector('input[name="job_type"]') : document.getElementById(id);
   }
-  var job = document.getElementById('job-type').value;
-  var details = document.getElementById('job-details').value.trim();
-  var dayVal = document.getElementById('preferred-day').value;
-  var name = document.getElementById('book-name').value.trim();
-  var email = document.getElementById('book-email').value.trim();
-  var area = document.getElementById('book-area').value.trim();
-  if (!job) fail('job-type', 'Please choose a job type.');
-  if (!details) fail('job-details', 'Please describe the job.');
-  var parsed = parseISODate(dayVal);
-  if (!dayVal || !parsed) fail('preferred-day', 'Please pick a preferred day.');
-  else if (dayVal < todayISO()) fail('preferred-day', 'Please pick today or a later day.');
-  else if (parsed.getDay() === 0) fail('preferred-day', 'Please pick a Monday to Saturday. We are closed on Sunday.');
-  if (!name) fail('book-name', 'Please add your name.');
-  if (!email) fail('book-email', 'Please add your email address.');
-  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fail('book-email', 'Please add a valid email address.');
-  if (!area) fail('book-area', 'Please add your town or area.');
+  if (step === 1) {
+    if (!selectedJobKey()) fail('job-type', 'Please tap the job you need.');
+  }
+  if (step === 2) {
+    var details = document.getElementById('job-details').value.trim();
+    var dayVal = document.getElementById('preferred-day').value;
+    if (!details) fail('job-details', 'Please describe the job.');
+    var parsed = parseISODate(dayVal);
+    if (!dayVal || !parsed) fail('preferred-day', 'Please pick a preferred day.');
+    else if (dayVal < todayISO()) fail('preferred-day', 'Please pick today or a later day.');
+    else if (parsed.getDay() === 0) fail('preferred-day', 'Please pick a Monday to Saturday. We are closed on Sunday.');
+  }
+  if (step === 3) {
+    var name = document.getElementById('book-name').value.trim();
+    var email = document.getElementById('book-email').value.trim();
+    var area = document.getElementById('book-area').value.trim();
+    if (!name) fail('book-name', 'Please add your name.');
+    if (!email) fail('book-email', 'Please add your email address.');
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fail('book-email', 'Please add a valid email address.');
+    if (!area) fail('book-area', 'Please add your town or area.');
+  }
   if (firstInvalid) {
-    var summary = document.getElementById('form-error');
-    summary.hidden = false;
-    summary.textContent = 'Please fix the highlighted fields and try again.';
+    showSummary('Please check this step and try again.');
     firstInvalid.focus();
     return false;
   }
   return true;
 }
 
+function validateBooking() {
+  if (!validateStep(1)) {
+    showStep(1);
+    return false;
+  }
+  if (!validateStep(2)) {
+    showStep(2);
+    return false;
+  }
+  if (!validateStep(3)) {
+    showStep(3);
+    return false;
+  }
+  return true;
+}
+
+function showStep(step) {
+  currentStep = step;
+  document.querySelectorAll('.booking-form .step').forEach(function (section) {
+    var active = Number(section.getAttribute('data-step')) === step;
+    section.classList.toggle('is-active', active);
+    section.hidden = document.documentElement.classList.contains('js') ? !active : false;
+  });
+  var progress = document.getElementById('step-progress');
+  if (progress) progress.textContent = 'Step ' + step + ' of 3';
+  var back = document.getElementById('step-back');
+  var next = document.getElementById('step-next');
+  var submit = document.getElementById('booking-submit');
+  if (back) back.hidden = step === 1;
+  if (next) next.hidden = step === 3;
+  if (submit) submit.hidden = step !== 3;
+  var heading = document.querySelector('#step-' + step + ' h2');
+  if (heading) heading.focus();
+}
+
 function buildPayload(includePhotos) {
   var form = document.getElementById('booking-form');
   var payload = new FormData();
+  var job = selectedJobInput();
   payload.set('enquiry_type', 'Small jobs booking');
   payload.set('_subject', 'Small jobs booking from easyproperty.ie');
   payload.set('_gotcha', document.getElementById('gotcha').value);
-  payload.set('job_type', document.getElementById('job-type').selectedOptions[0].text);
-  payload.set('job_type_key', document.getElementById('job-type').value);
+  payload.set('job_type', job ? job.value : '');
+  payload.set('job_type_key', selectedJobKey());
   payload.set('message', document.getElementById('job-details').value.trim());
   payload.set('preferred_day', document.getElementById('preferred-day').value);
   var time = form.querySelector('input[name="time_pref"]:checked');
@@ -267,13 +335,47 @@ function showThanks(photoWarning) {
   thanks.focus();
 }
 
+function sendBooking() {
+  var btn = document.getElementById('booking-submit');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  showSummary('');
+  var hadPhotos = selectedPhotos.length > 0;
+  postBooking(hadPhotos)
+    .then(function (result) {
+      if (result.ok) {
+        showThanks(false);
+        return null;
+      }
+      if (!hadPhotos) {
+        throw new Error((result.data && (result.data.error || (result.data.errors && result.data.errors[0] && result.data.errors[0].message))) || 'Something went wrong. Please try again.');
+      }
+      return postBooking(false).then(function (retry) {
+        if (retry.ok) {
+          showThanks(true);
+          return;
+        }
+        throw new Error((retry.data && retry.data.error) || 'Something went wrong. Please try again.');
+      });
+    })
+    .catch(function (ex) {
+      showSummary(ex && ex.message ? ex.message : 'Network error. Please check your connection and try again.');
+    })
+    .then(function () {
+      btn.disabled = false;
+      btn.textContent = 'Send request';
+    });
+}
+
 function initBooking() {
   var form = document.getElementById('booking-form');
   if (!form) return;
   form.action = BOOKING_FORM_URL;
   var day = document.getElementById('preferred-day');
   day.min = todayISO();
-  document.getElementById('job-type').addEventListener('change', updatePriceGuide);
+  document.querySelectorAll('input[name="job_type"]').forEach(function (input) {
+    input.addEventListener('change', updatePriceGuide);
+  });
   day.addEventListener('change', function () {
     updateSaturdayHint();
     var parsed = parseISODate(day.value);
@@ -289,42 +391,27 @@ function initBooking() {
     addPhotos(e.target.files);
     e.target.value = '';
   });
+  document.querySelectorAll('.booking-form h2').forEach(function (heading) {
+    heading.setAttribute('tabindex', '-1');
+  });
+  document.getElementById('step-next').addEventListener('click', function () {
+    if (!validateStep(currentStep)) return;
+    showStep(currentStep + 1);
+  });
+  document.getElementById('step-back').addEventListener('click', function () {
+    showStep(Math.max(1, currentStep - 1));
+  });
   captureBookingCampaign();
   updatePriceGuide();
+  if (document.documentElement.classList.contains('js')) showStep(1);
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (document.documentElement.classList.contains('js') && currentStep !== 3) {
+      if (validateStep(currentStep)) showStep(currentStep + 1);
+      return;
+    }
     if (!validateBooking()) return;
-    var btn = document.getElementById('booking-submit');
-    var err = document.getElementById('form-error');
-    btn.disabled = true;
-    btn.textContent = 'Sending...';
-    err.hidden = true;
-    var hadPhotos = selectedPhotos.length > 0;
-    postBooking(hadPhotos)
-      .then(function (result) {
-        if (result.ok) {
-          showThanks(false);
-          return null;
-        }
-        if (!hadPhotos) {
-          throw new Error((result.data && result.data.error) || 'Something went wrong. Please try again.');
-        }
-        return postBooking(false).then(function (retry) {
-          if (retry.ok) {
-            showThanks(true);
-            return;
-          }
-          throw new Error((retry.data && retry.data.error) || 'Something went wrong. Please try again.');
-        });
-      })
-      .catch(function (ex) {
-        err.hidden = false;
-        err.textContent = ex && ex.message ? ex.message : 'Network error. Please check your connection and try again.';
-      })
-      .then(function () {
-        btn.disabled = false;
-        btn.textContent = 'Send my request';
-      });
+    sendBooking();
   });
 }
 
